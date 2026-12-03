@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "那個服務已經在畫廊了",
         urlCouldNotReach: "無法讀取服務描述 : {message}。檢查 URL,或選擇層面型態以不檢查而加入它。",
         urlChooseLayerType: "選擇此 URL 的層型 。 只有 ArcGIS REST, WMS 和 WMTS 端點自動被檢測 。",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "在不讀取服務描述而加入( 它可能被取自此地或無法取自此地) , 因此標題出自 URL 。 有安全服務需要入住 在應用程式上接通它",
         basemapAddedFromUrl: "從 URL 新增了 Basemap 。",
         fromUrl: "網址"
       })

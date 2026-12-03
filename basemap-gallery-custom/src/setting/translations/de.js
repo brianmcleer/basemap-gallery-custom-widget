@@ -41,7 +41,7 @@ System.register([], function (e) {
         default: "(Standard)",
         noBasemapsSelectedUseTheBrowse: "Keine Basemaps ausgewählt. Verwenden Sie den Abschnitt Browse Portal Items oben, um Basemaps hinzuzufügen.",
         help: "Hilfe",
-        showHelpGuide: "Show Help Guide",
+        showHelpGuide: "Hilfeanweisungen anzeigen",
         showTheQuestionMarkButtonThat: "Zeigen Sie die Fragezeichentaste an, die das Widget-Hilfehandbuch öffnet",
         extraSmall: "Extra klein",
         small: "Klein",
@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Dieser Service ist bereits in der Galerie.",
         urlCouldNotReach: "Konnte die Servicebeschreibung nicht lesen: {message}Überprüfen Sie die URL oder wählen Sie den Schichttyp, um sie ohne Überprüfung hinzuzufügen.",
         urlChooseLayerType: "Wählen Sie den Layer-Typ für diese URL. Nur ArcGIS REST-, WMS- und WMTS-Endpunkte werden automatisch erkannt.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Hinzugefügt, ohne die servicebeschreibung zu lesen (sie kann von hier aus gesichert oder nicht erreichbar sein), so dass der titel von der url stammt. Ein gesicherter Dienst benötigt eine Anmeldung mit Zugriff darauf in der App.",
         basemapAddedFromUrl: "Basemap hinzugefügt von URL.",
         fromUrl: "URL"
       })

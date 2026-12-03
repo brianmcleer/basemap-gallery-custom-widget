@@ -67,7 +67,7 @@ System.register([], function (e) {
         layerTypeWms: "WMS",
         layerTypeWmts: "WMTS",
         optional: "ตัวเลือก",
-        title: "ชื่อ",
+        title: "คำนำหน้า",
         titlePlaceholder: "อ่านจากบริการ",
         thumbnail: "รูปขนาดเล็ก",
         thumbnailUrl: "ที่อยู่ URL ของภาพตัวอย่าง",
@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "บริการนั่นอยู่ในแกลอรี่แล้ว",
         urlCouldNotReach: "ไม่สามารถอ่านรายละเอียดของบริการ: {message}ตรวจที่อยู่ URL หรือเลือกชนิดของเลเยอร์ที่จะเพิ่มเข้าไปโดยไม่กาเลือก",
         urlChooseLayerType: "เลือกประเภทของเลเยอร์สําหรับที่อยู่ URL นี้ International AcGIS REST, WMS และ WMTS จุดปลายจะถูกตรวจสอบโดยอัตโนมัติ",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "เพิ่มข้อมูลเข้าไปโดยไม่อ่านรายละเอียดบริการ (อาจจะปลอดภัยหรืออ่านไม่ได้จากที่นี่) ดังนั้นชื่อเพลงนี้มาจากที่อยู่ URL บริการรักษาความปลอดภัยต้องลงนามด้วยการเข้าถึงในแอพ",
         basemapAddedFromUrl: "เพิ่มเบสแมปจากที่อยู่ URL",
         fromUrl: "ที่อยู่ URL"
       })

@@ -151,7 +151,7 @@ System.register([], function (e) {
         basemapGalleryWithVisibleBasemapsCountBasemapAvailable: "Базова галерия с {visibleBasemapsCount} базова карта на разположение. Използвайте клавишите със стрелки, за да навигирате между базовите карти. Натиснете Enter или Space, за да изберете и приложите базова карта към картата. Home ключ скокове към първа базова карта, Краят на ключ скокове до последната базова карта. Натиснете F, за да добавите или премахнете фокусираната базова карта от любимите. Любимите са закачени на върха на галерията.",
         pressCToCompareTheFocused: "Натиснете C, за да сравните фокусираната базова карта с текущата базова карта с помощта на плъзнете или микс режим.",
         compareIsOnInCompareBlendModeMode: "Сравнението е в {compareBlendMode} режим: Въведете или пространство избира базова карта за сравнение.",
-        unknown: "Непознато",
+        unknown: "Неизвестно",
         currentlySelectedTitle: "В момента е избран: {title}.",
         comparingTitleUseTheSliderTo: "Сравняване: {title}Използвай плъзгача, за да настроиш сравнението.",
         noBasemapsMatchSearchText: "Няма съвпадения \"{searchText}\".",

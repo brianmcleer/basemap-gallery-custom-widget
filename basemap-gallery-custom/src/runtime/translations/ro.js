@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Suprapunerea cu efecte de amestec",
         blendMode: "Mod amestec",
         opacityComparePosition: "Opacitate: {comparePosition}%",
-        base: "Bază",
+        base: "Baza",
         adjustDividerPositionComparePosition: "Ajustează poziția separatorului: {comparePosition}%",
         noMapWidgetConnected: "Niciun widget de hartă conectat",
         noMapConnected: "Nicio hartă conectată.",

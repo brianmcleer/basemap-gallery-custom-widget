@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Aquest servei ja és a la galeria.",
         urlCouldNotReach: "No s' ha pogut llegir la descripció del servei: {message}. Comproveu l' URL, o escolliu el tipus de capa per afegir- lo sense comprovar.",
         urlChooseLayerType: "Escolliu el tipus de capa per a aquest URL. Només s' han detectat punts d' acabament ArcGIS, WMS i WMTS.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "S' ha afegit sense llegir la descripció del servei (es pot estar assegurat o des d' aquí), per tant el títol ve de l' URL. Un servei assegurat necessita un senyal amb accés a l'app.",
         basemapAddedFromUrl: "Mapa base afegit des de l' URL.",
         fromUrl: "URL"
       })

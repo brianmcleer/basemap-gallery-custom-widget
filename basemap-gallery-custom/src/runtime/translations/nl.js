@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Overlay met mengeffecten",
         blendMode: "Mengmodus",
         opacityComparePosition: "Doorzichtigheid: {comparePosition}%",
-        base: "Voet",
+        base: "Basis",
         adjustDividerPositionComparePosition: "Verdeelstand aanpassen: {comparePosition}%",
         noMapWidgetConnected: "Geen kaartwidget verbonden",
         noMapConnected: "Geen kaart verbonden.",

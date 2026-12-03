@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "既にギャラリーにございます。",
         urlCouldNotReach: "サービスの記述を読まれません: {message}. URL をチェックするか、チェックせずにレイヤータイプを選択して下さい。",
         urlChooseLayerType: "このURLのレイヤータイプを選択します。 ArcGIS REST、WMS、WMTS エンドポイントのみを自動的に検出します。",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "サービスの記述を読んでいない追加(ここから安全でない場合があります)ので、タイトルはURLから来ます。 安全なサービスは、アプリ内でアクセスできるサインインが必要です。",
         basemapAddedFromUrl: "URLからベースマップを追加しました。",
         fromUrl: "サイトマップ"
       })

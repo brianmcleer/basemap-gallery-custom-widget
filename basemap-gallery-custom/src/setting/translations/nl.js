@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Die dienst staat al op de tribune.",
         urlCouldNotReach: "Kon de servicebeschrijving niet lezen: {message}Controleer de URL of kies het laagtype om het toe te voegen zonder te controleren.",
         urlChooseLayerType: "Kies het laagtype voor deze URL. Alleen ArcGIS REST, WMS en WMTS eindpunten worden automatisch gedetecteerd.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Toegevoegd zonder het lezen van de service beschrijving (het kan worden beveiligd of onbereikbaar vanaf hier), dus de titel komt van de URL. Een beveiligde dienst heeft een aanmelding nodig met toegang tot de app.",
         basemapAddedFromUrl: "Basemap toegevoegd van URL.",
         fromUrl: "URL"
       })

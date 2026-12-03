@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Acest serviciu este deja în galerie.",
         urlCouldNotReach: "Nu am putut citi descrierea serviciului: {message}. Verificați URL-ul, sau alegeți tipul de strat pentru a-l adăuga fără verificare.",
         urlChooseLayerType: "Alegeți tipul de strat pentru acest URL. Se detectează automat numai criteriile de evaluare a ARCGIS REST, WMS și WMTS.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Adăugat fără a citi descrierea serviciului (poate fi securizat sau imposibil de găsit de aici), astfel încât titlul vine de la URL. Un serviciu securizat are nevoie de un sign-in cu acces la acesta în aplicație.",
         basemapAddedFromUrl: "Hartă de bază adăugată din URL.",
         fromUrl: "URL"
       })

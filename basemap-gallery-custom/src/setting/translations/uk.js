@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Цей сервіс вже знаходиться в галереї.",
         urlCouldNotReach: "Не прочитав опис послуги: {message}. Перевірити URL або вибрати тип шару, щоб додати його без перевірки.",
         urlChooseLayerType: "Виберіть тип шару для цієї URL. автоматично виявляються лише кінцеві точки ArcGIS REST, WMS та WMTS.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Додано без читання опису сервісу (це може бути захищено або ненадійним звідси), тому назва походить від URL. Забезпечена послуга потребує входу з доступом до неї в додатку.",
         basemapAddedFromUrl: "Базова карта додано з URL.",
         fromUrl: "Контакти"
       })

@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "有混合效果的覆蓋",
         blendMode: "混合模式",
         opacityComparePosition: "不透明度 : {comparePosition}%",
-        base: "基本",
+        base: "基底",
         adjustDividerPositionComparePosition: "調整分隔符位置 : {comparePosition}%",
         noMapWidgetConnected: "沒有連接地圖元件",
         noMapConnected: "沒有地圖連接 。",

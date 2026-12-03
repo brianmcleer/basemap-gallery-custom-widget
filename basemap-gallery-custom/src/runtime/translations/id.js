@@ -151,7 +151,7 @@ System.register([], function (e) {
         basemapGalleryWithVisibleBasemapsCountBasemapAvailable: "Galeri peta dasar dengan {visibleBasemapsCount} peta bawah tanah tersedia. Gunakan tombol panah untuk menavigasi di antara basemap. Tekan Enter atau Space untuk memilih dan menerapkan peta dasar ke peta. Kunci rumah melompat ke basemap pertama, tombol End melompat ke basemap terakhir. Tekan F untuk menambahkan atau hapus peta dasar fokus dari favorit. Favorit ditempelkan ke atas galeri.",
         pressCToCompareTheFocused: "Tekan C untuk membandingkan peta dasar fokus dengan peta dasar saat ini menggunakan mode swipe atau berbaur.",
         compareIsOnInCompareBlendModeMode: "Bandingkan di dalam {compareBlendMode} mode: Enter atau Space memilih peta dasar untuk dibandingkan.",
-        unknown: "Tidak Diketahui",
+        unknown: "Tak dikenal",
         currentlySelectedTitle: "Dipilih: {title}.",
         comparingTitleUseTheSliderTo: "Membandingkan: {title}Gunakan slider untuk menyesuaikan perbandingan.",
         noBasemapsMatchSearchText: "Tidak ada peta dasar yang cocok \"{searchText}\".",

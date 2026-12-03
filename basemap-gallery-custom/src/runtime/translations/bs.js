@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Preklopi efektima mješavine",
         blendMode: "Stapanje",
         opacityComparePosition: "Neprozirnost: {comparePosition}%",
-        base: "Baza",
+        base: "Osnovno",
         adjustDividerPositionComparePosition: "Prilagodi poziciju dividera: {comparePosition}%",
         noMapWidgetConnected: "Grafički element sa mapom nije spojen",
         noMapConnected: "Karta nije povezana.",

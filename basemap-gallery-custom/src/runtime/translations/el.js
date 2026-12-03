@@ -151,7 +151,7 @@ System.register([], function (e) {
         basemapGalleryWithVisibleBasemapsCountBasemapAvailable: "Συλλογή χαρτών βάσης με {visibleBasemapsCount} χάρτης βάσης διαθέσιμος. Χρησιμοποιήστε τα πλήκτρα βέλους για να περιηγηθείτε ανάμεσα σε χάρτες βάσης. Πατήστε Enter ή Space για να επιλέξετε και να εφαρμόσετε έναν χάρτη βάσης στο χάρτη. Πήδημα κλειδιού στο πρώτο χάρτη βάσης, Τέλος άλματα κλειδιών στο τελευταίο χάρτη βάσης. Πατήστε F για να προσθέσετε ή να αφαιρέσετε τον εστιασμένο χάρτη βάσης από τα αγαπημένα. Τα αγαπημένα είναι καρφωμένα στην κορυφή της γκαλερί.",
         pressCToCompareTheFocused: "Πατήστε C για να συγκρίνετε τον εστιασμένο χάρτη βάσης με τον τρέχοντα χάρτη βάσης χρησιμοποιώντας λειτουργία swap ή mix.",
         compareIsOnInCompareBlendModeMode: "Η σύγκριση γίνεται σε {compareBlendMode} mode: Enter or Space επιλέγει τον χάρτη βάσης για σύγκριση.",
-        unknown: "Άγνωστη",
+        unknown: "Άγνωστο",
         currentlySelectedTitle: "Επί του παρόντος επιλεγμένο: {title}.",
         comparingTitleUseTheSliderTo: "Σύγκριση: {title}. Χρησιμοποιήστε την κύλιση για να ρυθμίσετε τη σύγκριση.",
         noBasemapsMatchSearchText: "Δεν basemaps ταιριάζουν \"{searchText}\".",

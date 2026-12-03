@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "A szertartás már a galériában van.",
         urlCouldNotReach: "Nem sikerült elolvasni a szolgáltatás leírását: {message}. Ellenőrizze az URL, vagy válassza ki a réteg típusát, hogy hozzá, ellenőrzés nélkül.",
         urlChooseLayerType: "Válassza ki az URL rétegtípusát. Csak az ArcGIS REST, a WMS és a WMTS végpontok észlelhetők automatikusan.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Hozzáadva a szolgáltatás leírása nélkül (innen lehet rögzíteni vagy elérhetetlen), így a cím az URL-ből származik. A biztosított szolgáltatáshoz egy jelszó kell, amihez hozzá lehet férni az alkalmazásban.",
         basemapAddedFromUrl: "Az URL-ből hozzáadott Basemap.",
         fromUrl: "URL"
       })

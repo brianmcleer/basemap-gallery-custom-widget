@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Ši tarnyba jau galerijoje.",
         urlCouldNotReach: "Nepavyko perskaityti paslaugos aprašymo: {message}. Patikrinkite URL, arba pasirinkite sluoksnio tipą, kad pridėtumėte jį netikrindami.",
         urlChooseLayerType: "Pasirinkite šio URL sluoksnio tipą. Automatiškai nustatomos tik ArcGIS REST, WMS ir WMTS vertinamosios baigtys.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Pridėta neskaitant paslaugos aprašymą (jis gali būti apsaugotas arba nepasiekiamas iš čia), todėl pavadinimas ateina iš URL. Apsaugotai paslaugai reikia ženklo su prieiga prie jos programėlėje.",
         basemapAddedFromUrl: "Basemap pridėta iš URL.",
         fromUrl: "URL"
       })

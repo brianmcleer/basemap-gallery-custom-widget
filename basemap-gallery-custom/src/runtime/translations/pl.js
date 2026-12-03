@@ -151,7 +151,7 @@ System.register([], function (e) {
         basemapGalleryWithVisibleBasemapsCountBasemapAvailable: "Galeria Basemap z {visibleBasemapsCount} Basemap dostępny. Użyj klawiszy strzałek do nawigowania między basemapami. Naciśnij Enter lub Space, aby wybrać i zastosować basemap do mapy. Home klucz skacze do pierwszego basemap, End klawisz skacze do ostatniego basemap. Naciśnij F, aby dodać lub usunąć skupioną bazę z ulubionych. Ulubieńcy są przypięci do góry galerii.",
         pressCToCompareTheFocused: "Naciśnij C, aby porównać skupiony basemap z aktualnym basemapem przy użyciu trybu swipe lub mieszanka.",
         compareIsOnInCompareBlendModeMode: "Porównaj {compareBlendMode} tryb: Enter lub Space wybiera bazę do porównania.",
-        unknown: "Nieznana",
+        unknown: "Nieznany",
         currentlySelectedTitle: "Obecnie zaznaczone: {title}.",
         comparingTitleUseTheSliderTo: "Porównanie: {title}. Użyj suwak do dostosowania porównania.",
         noBasemapsMatchSearchText: "Brak dopasowania basemaps \"{searchText}\".",

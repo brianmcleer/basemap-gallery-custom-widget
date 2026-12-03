@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Overlejring med blandingseffekter",
         blendMode: "Blend tilstand",
         opacityComparePosition: "Ugennemsigtighed: {comparePosition}%",
-        base: "Basis",
+        base: "Base",
         adjustDividerPositionComparePosition: "Justér delingsposition: {comparePosition}%",
         noMapWidgetConnected: "Ingen kortkontrol tilsluttet",
         noMapConnected: "Intet kort forbundet.",

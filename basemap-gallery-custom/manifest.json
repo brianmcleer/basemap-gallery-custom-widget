@@ -14,7 +14,7 @@
       "uri": "extensions/apply-default"
     }
   ],
-  "exbVersion": "1.21.0",
+  "exbVersion": "1.22.0",
   "author": "Brian McLeer",
   "description": "Gallery interface for selecting basemaps from portal",
   "copyright": "City of Grand Junction",

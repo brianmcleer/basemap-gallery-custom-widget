@@ -80,7 +80,7 @@ System.register([], function (e) {
         editBasemap: "Edit Basemap",
         useThePencilToEdit: "השתמש בעיפרון כדי לשנות כותרת, אגודל או כתובת שירות במקום.",
         saveChanges: "שמור",
-        cancel: "ביטול",
+        cancel: "בטל",
         basemapUpdated: "מפת בסיס מעודכנת",
         addBasemap: "תגית: Basemap",
         checkingService: "לבדוק את השירות...",
@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "השירות כבר נמצא בגלריה.",
         urlCouldNotReach: "לא יכול לקרוא את תיאור השירות: {message}בדוק את כתובת ה-URL, או בחר את סוג השכבה כדי להוסיף אותו ללא בדיקה.",
         urlChooseLayerType: "בחר את סוג השכבה עבור כתובת URL זו. רק ArcGIS REST, WMS ו- WMTS נקודות קצה מזוהה באופן אוטומטי.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "בנוסף מבלי לקרוא את תיאור השירות (יכול להיות מאובטח או בלתי אפשרי מכאן), כך הכותרת מגיעה מהכתובת. שירות מאובטח צריך Sign-in עם גישה אליו באפליקציית.",
         basemapAddedFromUrl: "מפת בסיס הוסיפה מ-URL.",
         fromUrl: "כתובת URL"
       })

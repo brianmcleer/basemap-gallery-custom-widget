@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Apimtis su mišinio efektais",
         blendMode: "Derinimo veiksena",
         opacityComparePosition: "Neskaidrumas: {comparePosition}%",
-        base: "Pagrindas",
+        base: "Bazė",
         adjustDividerPositionComparePosition: "Nustatykite daliklio padėtį: {comparePosition}%",
         noMapWidgetConnected: "Neprisijungtas žemėlapio valdiklis",
         noMapConnected: "Nėra prijungto žemėlapio.",

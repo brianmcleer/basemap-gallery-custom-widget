@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Se palvelu on jo galleriassa.",
         urlCouldNotReach: "Palvelun kuvausta ei voitu lukea: {message}. Tarkista URL, tai valitse kerros tyyppi lisätä sen tarkistamatta.",
         urlChooseLayerType: "Valitse kerroksen tyyppi tälle URL-osoitteelle. Vain ArcGIS REST-, WMS- ja WMTS-päätetapahtumat havaitaan automaattisesti.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Lisätty lukematta palvelun kuvaus (se voi olla suojattu tai tavoittamaton täältä), joten otsikko tulee URL. Turvattu palvelu tarvitsee sisäänkirjautumisen, johon on pääsy sovelluksessa.",
         basemapAddedFromUrl: "Basemap lisätty URL.",
         fromUrl: "URL-osoite"
       })

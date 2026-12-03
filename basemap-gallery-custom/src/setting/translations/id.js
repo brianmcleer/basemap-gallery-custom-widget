@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Layanan itu sudah ada di galeri.",
         urlCouldNotReach: "Tak bisa membaca keterangan layanan: {message}. Periksa URL, atau pilih tipe lapis untuk menambahkannya tanpa memeriksa.",
         urlChooseLayerType: "Pilih tipe lapis untuk URL ini. Hanya ArcGIS REST, WMS dan WMTS titik akhir terdeteksi secara otomatis.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Ditambahkan tanpa membaca deskripsi layanan (mungkin aman atau tidak dapat dicapai dari sini), sehingga judul berasal dari URL. Layanan aman butuh tanda tangan dengan akses ke aplikasi.",
         basemapAddedFromUrl: "Basemap ditambahkan dari URL.",
         fromUrl: "URL"
       })

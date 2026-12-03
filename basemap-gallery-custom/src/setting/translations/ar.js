@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "هذه الخدمة في المعرض",
         urlCouldNotReach: "لا يمكن قراءة وصف الخدمة: {message}تحقق من الـ (يورل) أو تختار من النوع الذي يضيفه دون التحقق",
         urlChooseLayerType: "اختر الطبقة من هذا النوع Only ArcGIS REST, WMS and WMTS endpoints are detected automatically.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "أضيف دون قراءة وصف الخدمة (قد يكون مضموناً أو لا يمكن الوصول إليه من هنا)، ولذلك يأتي العنوان من القانون الاتحادي. الخدمة المضمونة تحتاج إلى إشارة دخول مع الوصول إليها في التطبيق.",
         basemapAddedFromUrl: "أضيفت خريطة من URL.",
         fromUrl: "عنوان URL"
       })

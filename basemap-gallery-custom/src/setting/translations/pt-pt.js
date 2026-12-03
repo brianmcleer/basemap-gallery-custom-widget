@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Esse serviço já está na galeria.",
         urlCouldNotReach: "Não foi possível ler a descrição do serviço: {message}. Verifique o URL, ou escolha o tipo de camada para adicioná-lo sem verificar.",
         urlChooseLayerType: "Escolha o tipo de camada para este URL. Apenas os endpoints ArcGIS REST, WMS e WMTS são detectados automaticamente.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Adicionado sem ler a descrição do serviço (pode ser seguro ou inacessível daqui), então o título vem da URL. Um serviço seguro precisa de um login com acesso a ele no aplicativo.",
         basemapAddedFromUrl: "Mapa de base adicionado do URL.",
         fromUrl: "URL"
       })

@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Ta usługa jest już w galerii.",
         urlCouldNotReach: "Nie można odczytać opisu usługi: {message}. Sprawdź adres URL lub wybierz typ warstwy, aby dodać go bez sprawdzania.",
         urlChooseLayerType: "Wybierz typ warstwy dla tego adresu URL. Tylko punkty końcowe ArcGIS REST, WMS i WMTS są automatycznie wykrywane.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Dodano bez odczytu opisu usługi (może być zabezpieczony lub nieosiągalny stąd), więc tytuł pochodzi z adresu URL. Zabezpieczona usługa wymaga logowania z dostępem do niej w aplikacji.",
         basemapAddedFromUrl: "Basemap dodany z URL.",
         fromUrl: "Adres URL"
       })

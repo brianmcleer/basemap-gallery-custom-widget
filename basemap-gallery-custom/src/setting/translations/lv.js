@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Šis pakalpojums jau atrodas galerijā.",
         urlCouldNotReach: "Neizdevās nolasīt servisa aprakstu: {message}. Pārbaudiet URL, vai izvēlēties slāņa tipu, lai pievienotu to bez pārbaudes.",
         urlChooseLayerType: "Izvēlieties šī URL slāņa tipu. Automātiski nosaka tikai ArcGIS REST, WMS un WMTS mērķa kritērijus.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Pievienots, neizlasot pakalpojuma aprakstu (tas var būt nodrošināta vai nesasniedzams no šejienes), tāpēc nosaukums nāk no URL. Nodrošinātam pakalpojumam nepieciešama pierakstīšanās ar piekļuvi tam lietotnē.",
         basemapAddedFromUrl: "Bāzes karte pievienota no URL.",
         fromUrl: "Vietrādis (URL)"
       })

@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Ta služba je već u galeriji.",
         urlCouldNotReach: "Nisam mogao pročitati opis usluge: {message}. Provjerite URL ili izaberite tip sloja da ga dodate bez provjere.",
         urlChooseLayerType: "Odaberite tip sloja za ovaj URL. Automatski se otkrivaju samo ArcGIS REST, WMS i WMTS ishodi.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Dodano bez čitanja opisa usluge (može biti osigurano ili nedostupno odavde), tako da naslov dolazi od URL-a. Obezbjeđen servis treba prijavu sa pristupom u aplikaciji.",
         basemapAddedFromUrl: "Basemap dodan sa URL-a.",
         fromUrl: "URL"
       })

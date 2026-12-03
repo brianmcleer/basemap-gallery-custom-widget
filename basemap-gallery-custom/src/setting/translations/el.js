@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Αυτή η υπηρεσία είναι ήδη στην γκαλερί.",
         urlCouldNotReach: "Αδυναμία ανάγνωσης της περιγραφής υπηρεσίας: {message}. Ελέγξτε το URL, ή επιλέξτε τον τύπο στρώμα για να το προσθέσετε χωρίς έλεγχο.",
         urlChooseLayerType: "Επιλέξτε τον τύπο στρώματος για αυτό το URL. Ανιχνεύονται αυτόματα μόνο τα τελικά σημεία ArcGIS REST, WMS και WMTS.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Προστέθηκε χωρίς να διαβαστεί η περιγραφή της υπηρεσίας (μπορεί να είναι εξασφαλισμένη ή μη προσβάσιμη από εδώ), οπότε ο τίτλος προέρχεται από το URL. Μια ασφαλής υπηρεσία χρειάζεται μια σύνδεση με πρόσβαση σε αυτό στην εφαρμογή.",
         basemapAddedFromUrl: "Ο χάρτης βάσης προστέθηκε από το URL.",
         fromUrl: "Διεύθυνση URL"
       })

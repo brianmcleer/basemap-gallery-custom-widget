@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Apvalks ar jauktu iedarbību",
         blendMode: "Blend režīms",
         opacityComparePosition: "Necaurspīdīgums: {comparePosition}%",
-        base: "Pamata",
+        base: "Bāze",
         adjustDividerPositionComparePosition: "Regulēt dalītāja pozīciju: {comparePosition}%",
         noMapWidgetConnected: "Nav pieslēgta kartes logdaļa",
         noMapConnected: "Nav kartes pieslēgta.",

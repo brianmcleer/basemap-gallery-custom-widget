@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Denna tjänst är redan i galleriet.",
         urlCouldNotReach: "Kunde inte läsa servicebeskrivningen: {message}Kontrollera webbadressen, eller välj lagertypen för att lägga till den utan att kontrollera.",
         urlChooseLayerType: "Välj lagertyp för denna URL. Endast ArcGIS REST, WMS och WMTS slutpunkter upptäcks automatiskt.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Läggs till utan att läsa tjänstebeskrivningen (det kan säkras eller nås härifrån), så titeln kommer från webbadressen. En säker tjänst behöver en inloggning med tillgång till den i appen.",
         basemapAddedFromUrl: "Basemap läggs till från URL.",
         fromUrl: "URL"
       })

@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Ohitus ja sekoituksen vaikutukset",
         blendMode: "Sekoitustila",
         opacityComparePosition: "Opasiteetti: {comparePosition}%",
-        base: "Tausta",
+        base: "Perus",
         adjustDividerPositionComparePosition: "Säädä jakajaa: {comparePosition}%",
         noMapWidgetConnected: "Kartan elementtiä ei ole liitetty",
         noMapConnected: "Ei yhteyttä karttaan.",

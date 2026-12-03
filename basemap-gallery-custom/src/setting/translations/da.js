@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Den tjeneste er allerede på tilhørerpladserne.",
         urlCouldNotReach: "Kunne ikke læse servicebeskrivelsen: {message}. Tjek URL 'en, eller vælg lagtypen for at tilføje den uden at tjekke.",
         urlChooseLayerType: "Vælg lagtypen for denne URL. Kun ArcGIS REST, WMS og WMTS endepunkter detekteres automatisk.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Tilføjet uden at læse servicebeskrivelsen (det kan være sikret eller utilgængelig herfra), så titlen kommer fra URL 'en. En sikret tjeneste har brug for en sign-in med adgang til det i app' en.",
         basemapAddedFromUrl: "Basemap tilføjet fra URL.",
         fromUrl: "URL"
       })

@@ -172,14 +172,14 @@
       },
       "locales": {
         "ar": {
-          "file": "c041746de7b4",
+          "file": "4da3efb11189",
           "counts": {
-            "esri": 21,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -754,6 +754,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "القاعدة",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "-الموقف العادل {comparePosition}النسبة المئوية",
               "src": "machine",
@@ -834,6 +839,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "غير معروف",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "حاليا مختار: {title}.",
               "src": "machine",
@@ -897,14 +907,14 @@
           }
         },
         "bg": {
-          "file": "db0f23d13e08",
+          "file": "0ea1cd49c55d",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 140,
+            "machine": 142,
             "stale": 0,
             "missing": 0
           },
@@ -1479,6 +1489,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "База",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Настройка на позицията на делителя: {comparePosition}%",
               "src": "machine",
@@ -1554,6 +1569,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Неизвестно",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "В момента е избран: {title}.",
               "src": "machine",
@@ -1617,14 +1637,14 @@
           }
         },
         "bs": {
-          "file": "20134e76d5a4",
+          "file": "eacaad019e87",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 140,
+            "machine": 142,
             "stale": 0,
             "missing": 1
           },
@@ -2194,6 +2214,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Osnovno",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Prilagodi poziciju dividera: {comparePosition}%",
               "src": "machine",
@@ -2269,6 +2294,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Trenutno izabrani: {title}.",
               "src": "machine",
@@ -2334,12 +2364,12 @@
         "ca": {
           "file": "d7e6d4d144b1",
           "counts": {
-            "esri": 19,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 141,
+            "machine": 142,
             "stale": 0,
             "missing": 0
           },
@@ -2994,6 +3024,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Desconegut",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Seleccionat actualment: {title}.",
               "src": "machine",
@@ -3059,12 +3094,12 @@
         "cs": {
           "file": "39f42e1af779",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 140,
+            "machine": 142,
             "stale": 0,
             "missing": 0
           },
@@ -3639,6 +3674,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Základ",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Nastavit pozici děliče: {comparePosition}%",
               "src": "machine",
@@ -3714,6 +3754,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Neznámé",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "V současné době vybrané: {title}.",
               "src": "machine",
@@ -3777,14 +3822,14 @@
           }
         },
         "da": {
-          "file": "29e858d7c175",
+          "file": "44372dcd7cc4",
           "counts": {
-            "esri": 21,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -4364,6 +4409,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Base",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Justér delingsposition: {comparePosition}%",
               "src": "machine",
@@ -4439,6 +4489,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Ukendt",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "I øjeblikket valgt: {title}.",
               "src": "machine",
@@ -4504,12 +4559,12 @@
         "de": {
           "file": "42a853e51819",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 140,
+            "machine": 142,
             "stale": 0,
             "missing": 0
           },
@@ -5084,6 +5139,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Basis",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Position des Teilers einstellen: {comparePosition}%",
               "src": "machine",
@@ -5159,6 +5219,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Unbekannt",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Derzeit ausgewählt: {title}.",
               "src": "machine",
@@ -5222,14 +5287,14 @@
           }
         },
         "el": {
-          "file": "ff23bbb4ca26",
+          "file": "6571064fedd1",
           "counts": {
-            "esri": 21,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -5809,6 +5874,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Βάση",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Ρυθμίστε τη θέση του διαχωριστικού: {comparePosition}%",
               "src": "machine",
@@ -5884,6 +5954,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Άγνωστο",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Επί του παρόντος επιλεγμένο: {title}.",
               "src": "machine",
@@ -5949,12 +6024,12 @@
         "es": {
           "file": "7d2c7aa97c74",
           "counts": {
-            "esri": 20,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 142,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -6614,6 +6689,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Desconocido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Actualmente seleccionado: {title}.",
               "src": "machine",
@@ -6677,14 +6757,14 @@
           }
         },
         "et": {
-          "file": "e7d7c92332e0",
+          "file": "0a2395d28169",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -7259,6 +7339,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Baas",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Jagaja asukoha reguleerimine: {comparePosition}%",
               "src": "machine",
@@ -7334,6 +7419,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Tundmatu",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Praegu valitud: {title}.",
               "src": "machine",
@@ -7397,14 +7487,14 @@
           }
         },
         "fi": {
-          "file": "b3f72f0d1b9a",
+          "file": "7a823ffa361f",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -7979,6 +8069,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Perus",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Säädä jakajaa: {comparePosition}%",
               "src": "machine",
@@ -8054,6 +8149,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Tuntematon",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Tällä hetkellä valittu: {title}.",
               "src": "machine",
@@ -8117,14 +8217,14 @@
           }
         },
         "fr": {
-          "file": "9f3d2b28aa33",
+          "file": "57f03942b6fd",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -8699,6 +8799,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Base",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Régler la position du diviseur: {comparePosition}%",
               "src": "machine",
@@ -8774,6 +8879,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Inconnu",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Actuellement sélectionné : {title}.",
               "src": "machine",
@@ -8839,12 +8949,12 @@
         "he": {
           "file": "5082f50997ab",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -9419,6 +9529,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "בסיס",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "מיקום דיבידנד: {comparePosition}%%",
               "src": "machine",
@@ -9494,6 +9609,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "לא ידוע",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "נבחר כיום: {title}.",
               "src": "machine",
@@ -9557,14 +9677,14 @@
           }
         },
         "hr": {
-          "file": "28c35c5236d4",
+          "file": "11eedb95ba05",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -10139,6 +10259,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Osnova",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Podesi poziciju dividera: {comparePosition}%",
               "src": "machine",
@@ -10214,6 +10339,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Trenutno je odabrano: {title}.",
               "src": "machine",
@@ -10279,12 +10409,12 @@
         "hu": {
           "file": "1f4180039a54",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -10859,6 +10989,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Alap",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "A megosztó helyzetének beállítása: {comparePosition}%",
               "src": "machine",
@@ -10934,6 +11069,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Ismeretlen",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Jelenleg kijelölve: {title}.",
               "src": "machine",
@@ -10997,14 +11137,14 @@
           }
         },
         "id": {
-          "file": "001f43a04a48",
+          "file": "4b3a804e2db0",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -11579,6 +11719,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Dasar",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Atur posisi pembagi: {comparePosition}%",
               "src": "machine",
@@ -11654,6 +11799,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Tak dikenal",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Dipilih: {title}.",
               "src": "machine",
@@ -11719,12 +11869,12 @@
         "it": {
           "file": "5c67191479ea",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 142,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -12379,6 +12529,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Sconosciuto",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Attualmente selezionato: {title}.",
               "src": "machine",
@@ -12442,14 +12597,14 @@
           }
         },
         "ja": {
-          "file": "80b7156d8031",
+          "file": "ca8f19cfc09a",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -13024,6 +13179,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "ベース",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "ディバイダーの位置を調節して下さい: {comparePosition}ツイート",
               "src": "machine",
@@ -13099,6 +13259,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "未知の",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "現在選択中: {title}お問い合わせ",
               "src": "machine",
@@ -13162,14 +13327,14 @@
           }
         },
         "ko": {
-          "file": "0f686dfb57f6",
+          "file": "d9d96b1c0636",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -13744,6 +13909,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "기본 정보",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "분배자 위치를 조정하십시오: {comparePosition}%의 %",
               "src": "machine",
@@ -13819,6 +13989,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "이름 *",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "현재 선택: {title}·",
               "src": "machine",
@@ -13882,14 +14057,14 @@
           }
         },
         "lt": {
-          "file": "a7172e0e1ace",
+          "file": "22616807cdb9",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -14464,6 +14639,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Bazė",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Nustatykite daliklio padėtį: {comparePosition}%",
               "src": "machine",
@@ -14539,6 +14719,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nežinoma",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Šiuo metu pažymėta: {title}.",
               "src": "machine",
@@ -14602,14 +14787,14 @@
           }
         },
         "lv": {
-          "file": "b216c8c0d39c",
+          "file": "22d6b1692a46",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -15184,6 +15369,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Bāze",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Regulēt dalītāja pozīciju: {comparePosition}%",
               "src": "machine",
@@ -15259,6 +15449,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nezināms",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Šobrīd izvēlēts: {title}.",
               "src": "machine",
@@ -15322,14 +15517,14 @@
           }
         },
         "no": {
-          "file": "487f80fc2557",
+          "file": "4a684771428f",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -15904,6 +16099,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Base",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Juster splitterposisjon: {comparePosition}%",
               "src": "machine",
@@ -15979,6 +16179,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Ukjend",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "For tiden valgt: {title}..",
               "src": "machine",
@@ -16042,14 +16247,14 @@
           }
         },
         "nl": {
-          "file": "2458cae37354",
+          "file": "f4657e3da6ae",
           "counts": {
-            "esri": 21,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 142,
+            "machine": 144,
             "stale": 0,
             "missing": 0
           },
@@ -16629,6 +16834,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Basis",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Verdeelstand aanpassen: {comparePosition}%",
               "src": "machine",
@@ -16704,6 +16914,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Onbekend",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Momenteel geselecteerd: {title}.",
               "src": "machine",
@@ -16767,14 +16982,14 @@
           }
         },
         "pl": {
-          "file": "ec40f254cbcd",
+          "file": "bd293b4157bd",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -17349,6 +17564,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Podstawa",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Ustaw pozycję dzielnika: {comparePosition}%",
               "src": "machine",
@@ -17424,6 +17644,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nieznany",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Obecnie zaznaczone: {title}.",
               "src": "machine",
@@ -17489,12 +17714,12 @@
         "pt-br": {
           "file": "0395973aa636",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 142,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -18149,6 +18374,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Desconhecido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Atualmente selecionado: {title}.",
               "src": "machine",
@@ -18214,12 +18444,12 @@
         "pt-pt": {
           "file": "523b19a67c7f",
           "counts": {
-            "esri": 20,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 142,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -18874,6 +19104,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Desconhecido",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Atualmente selecionado: {title}.",
               "src": "machine",
@@ -18937,14 +19172,14 @@
           }
         },
         "ro": {
-          "file": "ba1b2b4f51cf",
+          "file": "19915de35f0f",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -19519,6 +19754,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Baza",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Ajustează poziția separatorului: {comparePosition}%",
               "src": "machine",
@@ -19594,6 +19834,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Necunoscut",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Alegeți în prezent: {title}.",
               "src": "machine",
@@ -19657,14 +19902,14 @@
           }
         },
         "ru": {
-          "file": "63d1a6365e07",
+          "file": "510f44054735",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -20239,6 +20484,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "База",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Скорректировать положение дел: {comparePosition}%",
               "src": "machine",
@@ -20314,6 +20564,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "неизвестный",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "В настоящее время отобраны: {title}.",
               "src": "machine",
@@ -20379,12 +20634,12 @@
         "sk": {
           "file": "c2e902554368",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -20959,6 +21214,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Základ",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Nastavenie polohy deliča: {comparePosition}%",
               "src": "machine",
@@ -21034,6 +21294,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Neznáme",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Aktuálne vybrané: {title}.",
               "src": "machine",
@@ -21097,14 +21362,14 @@
           }
         },
         "sl": {
-          "file": "4013ad36c49d",
+          "file": "37756283cd5d",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -21679,6 +21944,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Osnova",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Prilagodi položaj delilnika: {comparePosition}%",
               "src": "machine",
@@ -21754,6 +22024,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Neznano",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Trenutno izbrano: {title}.",
               "src": "machine",
@@ -21817,14 +22092,14 @@
           }
         },
         "sr": {
-          "file": "bd77bd8c3b06",
+          "file": "fcd4f3883e7b",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 139,
+            "machine": 141,
             "stale": 0,
             "missing": 2
           },
@@ -22399,6 +22674,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Baza",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Прилагодите позицију раздвајача: {comparePosition}%",
               "src": "machine",
@@ -22464,6 +22744,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Nepoznato",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Trenutno odabrano: {title}.",
               "src": "machine",
@@ -22527,14 +22812,14 @@
           }
         },
         "sv": {
-          "file": "a56d2fa9dab3",
+          "file": "10ba11e51d55",
           "counts": {
-            "esri": 20,
+            "esri": 18,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 143,
+            "machine": 145,
             "stale": 0,
             "missing": 0
           },
@@ -23114,6 +23399,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Base",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Justera dividerposition: {comparePosition}% % % %",
               "src": "machine",
@@ -23194,6 +23484,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Okänd",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "För närvarande vald: {title}.",
               "src": "machine",
@@ -23259,12 +23554,12 @@
         "th": {
           "file": "1f230dc59518",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -23839,6 +24134,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "ฐาน",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "ปรับตําแหน่งตัวแบ่ง: {comparePosition}%",
               "src": "machine",
@@ -23914,6 +24214,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "ไม่ทราบ",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "ที่เลือกไว้ในปัจจุบัน: {title}.",
               "src": "machine",
@@ -23977,14 +24282,14 @@
           }
         },
         "tr": {
-          "file": "c574a8c1e611",
+          "file": "295fc88f9302",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -24559,6 +24864,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Base Base",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Uyum pozisyonu: {comparePosition}% % % % % % % %",
               "src": "machine",
@@ -24634,6 +24944,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Bilinmeyen Bilinmeyen Bilinmeyen Bilinmeyen Bilinmeyen",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Şu anda seçilmiş: {title}.",
               "src": "machine",
@@ -24699,12 +25014,12 @@
         "zh-cn": {
           "file": "c5be3269d234",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -25279,6 +25594,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "基础",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "调整分隔器位置 : {comparePosition}百分比(%)",
               "src": "machine",
@@ -25354,6 +25674,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "目前选中 : {title}。 。 。 。",
               "src": "machine",
@@ -25417,14 +25742,14 @@
           }
         },
         "uk": {
-          "file": "38014fbe3c06",
+          "file": "5e59ab0cbf10",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -25999,6 +26324,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Головна",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Регульувати позицію дивідора: {comparePosition}1 час",
               "src": "machine",
@@ -26074,6 +26404,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Невідомо",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "В даний час вибрано: {title}й",
               "src": "machine",
@@ -26137,14 +26472,14 @@
           }
         },
         "vi": {
-          "file": "bd10b2230f9d",
+          "file": "f06938004650",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -26719,6 +27054,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "Cơ bản",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "Điều chỉnh vị trí phân chia: {comparePosition}%s",
               "src": "machine",
@@ -26794,6 +27134,11 @@
               "src": "machine",
               "h": "df89d0f1e00c"
             },
+            "unknown": {
+              "t": "Không rõ",
+              "src": "machine",
+              "h": "bc7819b34ff8"
+            },
             "currentlySelectedTitle": {
               "t": "Hiện thời đã chọn: {title}.",
               "src": "machine",
@@ -26857,14 +27202,14 @@
           }
         },
         "zh-hk": {
-          "file": "1589f0ee19ac",
+          "file": "ddb1d2e8cc0e",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -27439,6 +27784,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "基底",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "調整分隔符位置 : {comparePosition}%",
               "src": "machine",
@@ -27513,6 +27863,11 @@
               "t": "比較是在 {compareBlendMode} 模式 : 輸入或空格 選擇比對底圖。",
               "src": "machine",
               "h": "df89d0f1e00c"
+            },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
             },
             "currentlySelectedTitle": {
               "t": "目前選取的 : {title}.",
@@ -27577,14 +27932,14 @@
           }
         },
         "zh-tw": {
-          "file": "1589f0ee19ac",
+          "file": "ddb1d2e8cc0e",
           "counts": {
-            "esri": 22,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 141,
+            "machine": 143,
             "stale": 0,
             "missing": 0
           },
@@ -28159,6 +28514,11 @@
               "src": "machine",
               "h": "4740e3145bae"
             },
+            "base": {
+              "t": "基底",
+              "src": "machine",
+              "h": "077fe9c54ed5"
+            },
             "adjustDividerPositionComparePosition": {
               "t": "調整分隔符位置 : {comparePosition}%",
               "src": "machine",
@@ -28233,6 +28593,11 @@
               "t": "比較是在 {compareBlendMode} 模式 : 輸入或空格 選擇比對底圖。",
               "src": "machine",
               "h": "df89d0f1e00c"
+            },
+            "unknown": {
+              "t": "未知",
+              "src": "machine",
+              "h": "bc7819b34ff8"
             },
             "currentlySelectedTitle": {
               "t": "目前選取的 : {title}.",
@@ -28393,16 +28758,16 @@
       },
       "locales": {
         "ar": {
-          "file": "0f73d62ed0d4",
+          "file": "9217b7d0a158",
           "counts": {
-            "esri": 19,
-            "esri-check": 1,
+            "esri": 20,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -28735,6 +29100,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "أضيف دون قراءة وصف الخدمة (قد يكون مضموناً أو لا يمكن الوصول إليه من هنا)، ولذلك يأتي العنوان من القانون الاتحادي. الخدمة المضمونة تحتاج إلى إشارة دخول مع الوصول إليها في التطبيق.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "أضيفت خريطة من URL.",
               "src": "machine",
@@ -28743,16 +29113,16 @@
           }
         },
         "bg": {
-          "file": "15cd68bbd85c",
+          "file": "dde7656f7826",
           "counts": {
             "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -29085,6 +29455,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Добавено без да се чете описанието на услугата (може да бъде осигурено или недостъпно от тук), така че заглавието идва от URL. Осигурената услуга се нуждае от регистрация с достъп до нея в приложението.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap добавен от URL.",
               "src": "machine",
@@ -29093,16 +29468,16 @@
           }
         },
         "bs": {
-          "file": "c43a2f2c43cf",
+          "file": "58d48e947d22",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -29435,6 +29810,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Dodano bez čitanja opisa usluge (može biti osigurano ili nedostupno odavde), tako da naslov dolazi od URL-a. Obezbjeđen servis treba prijavu sa pristupom u aplikaciji.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap dodan sa URL-a.",
               "src": "machine",
@@ -29448,16 +29828,16 @@
           }
         },
         "ca": {
-          "file": "b195d3be6424",
+          "file": "830caf56f407",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -29790,6 +30170,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "S' ha afegit sense llegir la descripció del servei (es pot estar assegurat o des d' aquí), per tant el títol ve de l' URL. Un servei assegurat necessita un senyal amb accés a l'app.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Mapa base afegit des de l' URL.",
               "src": "machine",
@@ -29803,16 +30188,16 @@
           }
         },
         "cs": {
-          "file": "d0579ce4ba1a",
+          "file": "adfb719c9bd4",
           "counts": {
             "esri": 17,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -30145,6 +30530,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Přidáno bez čtení popisu služby (může být zajištěno nebo nedostupný odtud), takže název pochází z URL. Zajištěná služba potřebuje sign- in s přístupem k němu v aplikaci.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Základ přidán z URL.",
               "src": "machine",
@@ -30153,16 +30543,16 @@
           }
         },
         "da": {
-          "file": "fd6f6e1f53ed",
+          "file": "5bf7097d3889",
           "counts": {
-            "esri": 19,
-            "esri-check": 0,
+            "esri": 18,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -30495,6 +30885,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Tilføjet uden at læse servicebeskrivelsen (det kan være sikret eller utilgængelig herfra), så titlen kommer fra URL 'en. En sikret tjeneste har brug for en sign-in med adgang til det i app' en.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap tilføjet fra URL.",
               "src": "machine",
@@ -30508,16 +30903,16 @@
           }
         },
         "de": {
-          "file": "e0c86b9fc87b",
+          "file": "e70595cc2e36",
           "counts": {
-            "esri": 17,
+            "esri": 18,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 70,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -30664,11 +31059,6 @@
               "t": "Keine Basemaps ausgewählt. Verwenden Sie den Abschnitt Browse Portal Items oben, um Basemaps hinzuzufügen.",
               "src": "machine",
               "h": "2875d7bec54b"
-            },
-            "showHelpGuide": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             },
             "extraSmall": {
               "t": "Extra klein",
@@ -30860,6 +31250,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Hinzugefügt, ohne die servicebeschreibung zu lesen (sie kann von hier aus gesichert oder nicht erreichbar sein), so dass der titel von der url stammt. Ein gesicherter Dienst benötigt eine Anmeldung mit Zugriff darauf in der App.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap hinzugefügt von URL.",
               "src": "machine",
@@ -30873,16 +31268,16 @@
           }
         },
         "el": {
-          "file": "133b1da79c11",
+          "file": "0eee01dc7397",
           "counts": {
             "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -31215,6 +31610,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Προστέθηκε χωρίς να διαβαστεί η περιγραφή της υπηρεσίας (μπορεί να είναι εξασφαλισμένη ή μη προσβάσιμη από εδώ), οπότε ο τίτλος προέρχεται από το URL. Μια ασφαλής υπηρεσία χρειάζεται μια σύνδεση με πρόσβαση σε αυτό στην εφαρμογή.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Ο χάρτης βάσης προστέθηκε από το URL.",
               "src": "machine",
@@ -31223,16 +31623,16 @@
           }
         },
         "es": {
-          "file": "efda40501fcb",
+          "file": "2a15cabd19ed",
           "counts": {
             "esri": 18,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -31565,6 +31965,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Añadido sin leer la descripción del servicio (puede ser asegurado o inalcanzable desde aquí), por lo que el título viene de la URL. Un servicio asegurado necesita un registro con acceso a él en la aplicación.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap añadido desde URL.",
               "src": "machine",
@@ -31578,16 +31983,16 @@
           }
         },
         "et": {
-          "file": "8c5719f3b3b0",
+          "file": "0342a9ca8d4b",
           "counts": {
-            "esri": 18,
-            "esri-check": 1,
+            "esri": 19,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -31920,6 +32325,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Lisatud ilma teenuse kirjeldust lugemata (see võib olla siit turvatud või kättesaamatu), nii et pealkiri pärineb URL-ist. Turvaline teenus vajab sisselogimist, millele on rakenduses juurdepääs.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "URL- i põhjal lisatud alus.",
               "src": "machine",
@@ -31933,16 +32343,16 @@
           }
         },
         "fi": {
-          "file": "cc0a56fd3b68",
+          "file": "e6d6a5192c22",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -32275,6 +32685,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Lisätty lukematta palvelun kuvaus (se voi olla suojattu tai tavoittamaton täältä), joten otsikko tulee URL. Turvattu palvelu tarvitsee sisäänkirjautumisen, johon on pääsy sovelluksessa.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap lisätty URL.",
               "src": "machine",
@@ -32283,16 +32698,16 @@
           }
         },
         "fr": {
-          "file": "24440d8057eb",
+          "file": "6a6f86a098ab",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -32625,6 +33040,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Ajouté sans lire la description de service (il peut être sécurisé ou inaccessible d'ici), donc le titre vient de l'URL. Un service sécurisé nécessite une connexion avec accès dans l'application.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Carte de base ajoutée depuis l'URL.",
               "src": "machine",
@@ -32638,16 +33058,16 @@
           }
         },
         "he": {
-          "file": "da429b685801",
+          "file": "3464353740ef",
           "counts": {
             "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -32980,6 +33400,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "בנוסף מבלי לקרוא את תיאור השירות (יכול להיות מאובטח או בלתי אפשרי מכאן), כך הכותרת מגיעה מהכתובת. שירות מאובטח צריך Sign-in עם גישה אליו באפליקציית.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "מפת בסיס הוסיפה מ-URL.",
               "src": "machine",
@@ -32988,16 +33413,16 @@
           }
         },
         "hr": {
-          "file": "1b2e6cd685c8",
+          "file": "54816858ac34",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -33330,6 +33755,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Dodano bez čitanja opisa usluge (može biti osigurano ili nedostupno odavde), tako da naslov dolazi od URL-a. Osigurana usluga treba prijavu s pristupom u aplikaciji.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap dodan iz URL-a.",
               "src": "machine",
@@ -33343,16 +33773,16 @@
           }
         },
         "hu": {
-          "file": "b5f2f738e158",
+          "file": "37e881dfd929",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -33685,6 +34115,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Hozzáadva a szolgáltatás leírása nélkül (innen lehet rögzíteni vagy elérhetetlen), így a cím az URL-ből származik. A biztosított szolgáltatáshoz egy jelszó kell, amihez hozzá lehet férni az alkalmazásban.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Az URL-ből hozzáadott Basemap.",
               "src": "machine",
@@ -33698,16 +34133,16 @@
           }
         },
         "id": {
-          "file": "283852150551",
+          "file": "040d32fe2618",
           "counts": {
             "esri": 18,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -34045,6 +34480,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Ditambahkan tanpa membaca deskripsi layanan (mungkin aman atau tidak dapat dicapai dari sini), sehingga judul berasal dari URL. Layanan aman butuh tanda tangan dengan akses ke aplikasi.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap ditambahkan dari URL.",
               "src": "machine",
@@ -34058,16 +34498,16 @@
           }
         },
         "it": {
-          "file": "0482b9afc045",
+          "file": "b10d42e9c660",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 19,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -34400,6 +34840,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Aggiunto senza leggere la descrizione del servizio (può essere protetto o irraggiungibile da qui), quindi il titolo viene dall'URL. Un servizio sicuro ha bisogno di un accesso con accesso a esso nell'app.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap aggiunta da URL.",
               "src": "machine",
@@ -34408,16 +34853,16 @@
           }
         },
         "ja": {
-          "file": "a9eeddb92319",
+          "file": "b3d263de6f2b",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -34750,6 +35195,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "サービスの記述を読んでいない追加(ここから安全でない場合があります)ので、タイトルはURLから来ます。 安全なサービスは、アプリ内でアクセスできるサインインが必要です。",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "URLからベースマップを追加しました。",
               "src": "machine",
@@ -34758,16 +35208,16 @@
           }
         },
         "ko": {
-          "file": "e5994fefeb13",
+          "file": "66094be8b895",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -35100,6 +35550,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "서비스 설명을 읽지 않고 추가하십시오 (여기에서 보안되거나 제한 될 수 있습니다), 그래서 제목은 URL에서 온다. 보안 서비스는 앱에 액세스 할 수있는 로그인이 필요합니다.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "URL에서 추가되는 Basemap.",
               "src": "machine",
@@ -35108,16 +35563,16 @@
           }
         },
         "lt": {
-          "file": "6f4e302aaf02",
+          "file": "3986387d2070",
           "counts": {
-            "esri": 19,
-            "esri-check": 0,
+            "esri": 18,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -35450,6 +35905,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Pridėta neskaitant paslaugos aprašymą (jis gali būti apsaugotas arba nepasiekiamas iš čia), todėl pavadinimas ateina iš URL. Apsaugotai paslaugai reikia ženklo su prieiga prie jos programėlėje.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap pridėta iš URL.",
               "src": "machine",
@@ -35463,16 +35923,16 @@
           }
         },
         "lv": {
-          "file": "c5854c940750",
+          "file": "51a13a6cdc47",
           "counts": {
             "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -35805,6 +36265,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Pievienots, neizlasot pakalpojuma aprakstu (tas var būt nodrošināta vai nesasniedzams no šejienes), tāpēc nosaukums nāk no URL. Nodrošinātam pakalpojumam nepieciešama pierakstīšanās ar piekļuvi tam lietotnē.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Bāzes karte pievienota no URL.",
               "src": "machine",
@@ -35813,16 +36278,16 @@
           }
         },
         "no": {
-          "file": "527df25c7a0d",
+          "file": "bef64a5cf888",
           "counts": {
             "esri": 17,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -36155,6 +36620,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Lagt til uten å lese tjenestebeskrivelsen (det kan være sikret eller uakseptabelt herfra), så tittelen kommer fra URL. En sikker tjeneste trenger en innlogging med tilgang til den i appen.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap lagt til fra URL.",
               "src": "machine",
@@ -36168,16 +36638,16 @@
           }
         },
         "nl": {
-          "file": "6d4aeb640f30",
+          "file": "5dacba4700b5",
           "counts": {
-            "esri": 18,
-            "esri-check": 0,
+            "esri": 17,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -36515,6 +36985,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Toegevoegd zonder het lezen van de service beschrijving (het kan worden beveiligd of onbereikbaar vanaf hier), dus de titel komt van de URL. Een beveiligde dienst heeft een aanmelding nodig met toegang tot de app.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap toegevoegd van URL.",
               "src": "machine",
@@ -36528,16 +37003,16 @@
           }
         },
         "pl": {
-          "file": "15a60b11115c",
+          "file": "d031d63ce00f",
           "counts": {
-            "esri": 17,
-            "esri-check": 3,
+            "esri": 18,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -36870,6 +37345,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Dodano bez odczytu opisu usługi (może być zabezpieczony lub nieosiągalny stąd), więc tytuł pochodzi z adresu URL. Zabezpieczona usługa wymaga logowania z dostępem do niej w aplikacji.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap dodany z URL.",
               "src": "machine",
@@ -36878,16 +37358,16 @@
           }
         },
         "pt-br": {
-          "file": "3f6e340adc24",
+          "file": "c0d4a9b855bc",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -37220,6 +37700,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Adicionado sem ler a descrição do serviço (pode ser seguro ou inacessível daqui), então o título vem da URL. Um serviço seguro precisa de uma entrada com acesso ao aplicativo.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Mapa de base adicionado do URL.",
               "src": "machine",
@@ -37233,16 +37718,16 @@
           }
         },
         "pt-pt": {
-          "file": "1dc0e7ed232d",
+          "file": "8787dad357a5",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -37575,6 +38060,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Adicionado sem ler a descrição do serviço (pode ser seguro ou inacessível daqui), então o título vem da URL. Um serviço seguro precisa de um login com acesso a ele no aplicativo.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Mapa de base adicionado do URL.",
               "src": "machine",
@@ -37588,16 +38078,16 @@
           }
         },
         "ro": {
-          "file": "eda669a4abb1",
+          "file": "08315b98816b",
           "counts": {
             "esri": 18,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -37930,6 +38420,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Adăugat fără a citi descrierea serviciului (poate fi securizat sau imposibil de găsit de aici), astfel încât titlul vine de la URL. Un serviciu securizat are nevoie de un sign-in cu acces la acesta în aplicație.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Hartă de bază adăugată din URL.",
               "src": "machine",
@@ -37943,16 +38438,16 @@
           }
         },
         "ru": {
-          "file": "58d06a6a1510",
+          "file": "e852670ecb1c",
           "counts": {
             "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -38285,6 +38780,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Добавлено без прочтения описания службы (здесь оно может быть защищено или недостижимо), поэтому заголовок исходит из URL. Защищенный сервис нуждается в входе с доступом к нему в приложении.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap добавлен с URL.",
               "src": "machine",
@@ -38293,16 +38793,16 @@
           }
         },
         "sk": {
-          "file": "e3dc38a152a6",
+          "file": "0bd48a09b4c0",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 2
+            "missing": 1
           },
           "entries": {
             "displayMode": {
@@ -38630,6 +39130,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Pridané bez čítania popis služby (môže byť zabezpečené alebo nedostupné odtiaľto), takže názov pochádza z URL. Zabezpečená služba potrebuje prihlásenie s prístupom k nej v aplikácii.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap pridaný z URL.",
               "src": "machine",
@@ -38643,16 +39148,16 @@
           }
         },
         "sl": {
-          "file": "92c0af16148c",
+          "file": "811bfb4eed5e",
           "counts": {
-            "esri": 16,
-            "esri-check": 3,
+            "esri": 17,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 2
+            "missing": 1
           },
           "entries": {
             "displayMode": {
@@ -38980,6 +39485,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Dodano brez branja opisa storitve (lahko je zavarovano ali nedosegljivo od tukaj), tako da naslov prihaja iz URL. Zavarovana storitev potrebuje vpisovanje z dostopom do nje v aplikaciji.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Osnovna karta dodana z URL- ja.",
               "src": "machine",
@@ -38993,16 +39503,16 @@
           }
         },
         "sr": {
-          "file": "e9acc5bcecd3",
+          "file": "9926f84a3902",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -39335,6 +39845,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Dodat bez čitanja opisa servisa (može biti obezbeđen ili nedostupan odavde), tako da naslov dolazi sa URL-a. Obezbeđeni servis treba da se prijavi sa pristupom u aplikaciji.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap dodan sa URL-a.",
               "src": "machine",
@@ -39348,16 +39863,16 @@
           }
         },
         "sv": {
-          "file": "92a8a7a4bdf9",
+          "file": "8ae3ecc9ce39",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -39690,6 +40205,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Läggs till utan att läsa tjänstebeskrivningen (det kan säkras eller nås härifrån), så titeln kommer från webbadressen. En säker tjänst behöver en inloggning med tillgång till den i appen.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap läggs till från URL.",
               "src": "machine",
@@ -39703,16 +40223,16 @@
           }
         },
         "th": {
-          "file": "8773d072d4bd",
+          "file": "39a5d0e202a4",
           "counts": {
-            "esri": 18,
-            "esri-check": 2,
+            "esri": 19,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -40045,6 +40565,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "เพิ่มข้อมูลเข้าไปโดยไม่อ่านรายละเอียดบริการ (อาจจะปลอดภัยหรืออ่านไม่ได้จากที่นี่) ดังนั้นชื่อเพลงนี้มาจากที่อยู่ URL บริการรักษาความปลอดภัยต้องลงนามด้วยการเข้าถึงในแอพ",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "เพิ่มเบสแมปจากที่อยู่ URL",
               "src": "machine",
@@ -40053,16 +40578,16 @@
           }
         },
         "tr": {
-          "file": "b3168a88df52",
+          "file": "f28664ae3255",
           "counts": {
             "esri": 19,
-            "esri-check": 0,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -40209,11 +40734,6 @@
               "t": "Hiçbir tabanmaps seçilmiş. Bazmaps eklemek için yukarıdaki Göz Portal Eşyaları bölümünü kullanın.",
               "src": "machine",
               "h": "2875d7bec54b"
-            },
-            "showHelpGuide": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             },
             "extraSmall": {
               "t": "Ekstra Küçük",
@@ -40400,6 +40920,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Hizmet açıklamasını okumadan önce eklendi (buradan güvenli veya ulaşılamaz olabilir), bu yüzden başlık URL'den geliyor. Güvenli bir servis, uygulamada ona erişimle bir işarete ihtiyaç duyar.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Basemap URL'den eklendi.",
               "src": "machine",
@@ -40408,16 +40933,16 @@
           }
         },
         "zh-cn": {
-          "file": "3bd75bc5f73a",
+          "file": "48f7b94ffcb5",
           "counts": {
             "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -40750,6 +41275,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "在不读取服务描述的情况下添加(它可能从这里安全或无法到达),所以标题来自URL. 安全服务需要登录 并访问在应用程序。",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "从 URL 添加了 Basemap 。",
               "src": "machine",
@@ -40758,16 +41288,16 @@
           }
         },
         "uk": {
-          "file": "0bca82763c22",
+          "file": "662646803767",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -41100,6 +41630,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Додано без читання опису сервісу (це може бути захищено або ненадійним звідси), тому назва походить від URL. Забезпечена послуга потребує входу з доступом до неї в додатку.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Базова карта додано з URL.",
               "src": "machine",
@@ -41108,16 +41643,16 @@
           }
         },
         "vi": {
-          "file": "d78d1a55ee63",
+          "file": "b2e211721cca",
           "counts": {
             "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -41450,6 +41985,11 @@
               "src": "machine",
               "h": "0714a4219796"
             },
+            "urlAddedWithoutCheck": {
+              "t": "Thêm vào đó không đọc mô tả dịch vụ (nó có thể được bảo mật hay không thể tới từ đây), vì vậy tiêu đề đến từ URL. Một dịch vụ bảo mật cần đăng nhập vào ứng dụng.",
+              "src": "machine",
+              "h": "e225631ad71e"
+            },
             "basemapAddedFromUrl": {
               "t": "Sơ đồ cơ bản được thêm vào từ URL.",
               "src": "machine",
@@ -41463,16 +42003,16 @@
           }
         },
         "zh-hk": {
-          "file": "37fb7acc59db",
+          "file": "525262c5877b",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -41804,6 +42344,11 @@
               "t": "選擇此 URL 的層型 。 只有 ArcGIS REST, WMS 和 WMTS 端點自動被檢測 。",
               "src": "machine",
               "h": "0714a4219796"
+            },
+            "urlAddedWithoutCheck": {
+              "t": "在不讀取服務描述而加入( 它可能被取自此地或無法取自此地) , 因此標題出自 URL 。 有安全服務需要入住 在應用程式上接通它",
+              "src": "machine",
+              "h": "e225631ad71e"
             },
             "basemapAddedFromUrl": {
               "t": "從 URL 新增了 Basemap 。",
@@ -41813,16 +42358,16 @@
           }
         },
         "zh-tw": {
-          "file": "37fb7acc59db",
+          "file": "525262c5877b",
           "counts": {
             "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 1
+            "missing": 0
           },
           "entries": {
             "displayMode": {
@@ -42154,6 +42699,11 @@
               "t": "選擇此 URL 的層型 。 只有 ArcGIS REST, WMS 和 WMTS 端點自動被檢測 。",
               "src": "machine",
               "h": "0714a4219796"
+            },
+            "urlAddedWithoutCheck": {
+              "t": "在不讀取服務描述而加入( 它可能被取自此地或無法取自此地) , 因此標題出自 URL 。 有安全服務需要入住 在應用程式上接通它",
+              "src": "machine",
+              "h": "e225631ad71e"
             },
             "basemapAddedFromUrl": {
               "t": "從 URL 新增了 Basemap 。",

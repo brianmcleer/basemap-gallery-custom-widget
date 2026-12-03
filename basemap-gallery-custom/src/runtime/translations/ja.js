@@ -151,7 +151,7 @@ System.register([], function (e) {
         basemapGalleryWithVisibleBasemapsCountBasemapAvailable: "ベースマップギャラリー {visibleBasemapsCount} ベースマップが利用できます。 矢印キーを使用して、ベースマップ間で移動します。 地図にベースマップを選択および適用するために、 Enter または Space を押します。 ホームキーは最初のベースマップにジャンプし、エンドキーは最後のベースマップにジャンプします。 お気に入りからフォーカスしたベースマップを追加または削除するFを押します。 お気に入りはギャラリーの一番上にピン留めされます。",
         pressCToCompareTheFocused: "Cを押すと、スワイプまたはブレンドモードを使用して、現在のベースマップと集中したベースマップを比較します。",
         compareIsOnInCompareBlendModeMode: "比較は、 {compareBlendMode} モード: かスペースは比較するためにベースマップを選びます。",
-        unknown: "不明",
+        unknown: "未知の",
         currentlySelectedTitle: "現在選択中: {title}お問い合わせ",
         comparingTitleUseTheSliderTo: "比較: {title}. 比較を調節するのにスライダーを使用して下さい。",
         noBasemapsMatchSearchText: "ベースマップが一致しない \"{searchText}お問い合わせ",

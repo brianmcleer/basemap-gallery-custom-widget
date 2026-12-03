@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "الإفراط في التأثيرات",
         blendMode: "النمط العنيف",
         opacityComparePosition: "Opacity: {comparePosition}النسبة المئوية",
-        base: "أساسي",
+        base: "القاعدة",
         adjustDividerPositionComparePosition: "-الموقف العادل {comparePosition}النسبة المئوية",
         noMapWidgetConnected: "لا توجد خريطة",
         noMapConnected: "لا توجد خريطة مرتبطة",

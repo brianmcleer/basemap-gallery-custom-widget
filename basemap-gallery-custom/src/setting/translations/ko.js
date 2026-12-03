@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "그 서비스는 이미 갤러리에 있습니다.",
         urlCouldNotReach: "서비스 설명을 읽을 수 없습니다: {message}. URL을 체크하거나, 체크 없이 층 유형을 추가하기 위하여 선택합니다.",
         urlChooseLayerType: "이 URL의 레이어 유형을 선택합니다. ArcGIS REST, WMS 및 WMTS 엔드포인트만 자동으로 감지됩니다.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "서비스 설명을 읽지 않고 추가하십시오 (여기에서 보안되거나 제한 될 수 있습니다), 그래서 제목은 URL에서 온다. 보안 서비스는 앱에 액세스 할 수있는 로그인이 필요합니다.",
         basemapAddedFromUrl: "URL에서 추가되는 Basemap.",
         fromUrl: "사이트 맵"
       })

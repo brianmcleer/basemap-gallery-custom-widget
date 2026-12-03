@@ -134,7 +134,7 @@ System.register([], function (e) {
         overlayWithBlendEffects: "Superposition avec effets de mélange",
         blendMode: "Mode mélange",
         opacityComparePosition: "Opacité: {comparePosition}%",
-        base: "De base",
+        base: "Base",
         adjustDividerPositionComparePosition: "Régler la position du diviseur: {comparePosition}%",
         noMapWidgetConnected: "Aucun widget de carte connecté",
         noMapConnected: "Pas de carte connectée.",

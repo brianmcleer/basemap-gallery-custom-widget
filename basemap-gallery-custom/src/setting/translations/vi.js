@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Dịch vụ đó đã ở trong phòng tranh rồi.",
         urlCouldNotReach: "Không đọc được mô tả dịch vụ: {message}. Hãy kiểm tra URL, hoặc chọn kiểu lớp cần thêm vào mà không kiểm tra.",
         urlChooseLayerType: "Chọn kiểu lớp cho URL này. Chỉ có ArcGIS RST, WMS và WMTS được phát hiện tự động.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Thêm vào đó không đọc mô tả dịch vụ (nó có thể được bảo mật hay không thể tới từ đây), vì vậy tiêu đề đến từ URL. Một dịch vụ bảo mật cần đăng nhập vào ứng dụng.",
         basemapAddedFromUrl: "Sơ đồ cơ bản được thêm vào từ URL.",
         fromUrl: "URL"
       })

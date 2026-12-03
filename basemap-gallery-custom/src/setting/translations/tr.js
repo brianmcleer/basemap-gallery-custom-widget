@@ -41,7 +41,7 @@ System.register([], function (e) {
         default: "(Default)",
         noBasemapsSelectedUseTheBrowse: "Hiçbir tabanmaps seçilmiş. Bazmaps eklemek için yukarıdaki Göz Portal Eşyaları bölümünü kullanın.",
         help: "Yardım",
-        showHelpGuide: "Show help guide",
+        showHelpGuide: "Yardım kılavuzunu göster",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster",
         extraSmall: "Ekstra Küçük",
         small: "Küçük",
@@ -88,7 +88,7 @@ System.register([], function (e) {
         urlAlreadyAdded: "Bu hizmet zaten galeride.",
         urlCouldNotReach: "Hizmet açıklamasını okuyamazdı: {message}URL'yi kontrol edin veya kontrol etmeden eklemek için katmanı türünü seçin.",
         urlChooseLayerType: "Bu URL için katman tipi seçin. Sadece ArcGIS REST, WMS ve WMTS uç noktaları otomatik olarak tespit edilir.",
-        urlAddedWithoutCheck: "Added without reading the service description (it may be secured or unreachable from here), so the title comes from the URL. A secured service needs a sign-in with access to it in the app.",
+        urlAddedWithoutCheck: "Hizmet açıklamasını okumadan önce eklendi (buradan güvenli veya ulaşılamaz olabilir), bu yüzden başlık URL'den geliyor. Güvenli bir servis, uygulamada ona erişimle bir işarete ihtiyaç duyar.",
         basemapAddedFromUrl: "Basemap URL'den eklendi.",
         fromUrl: "URL URL URL URL"
       })
