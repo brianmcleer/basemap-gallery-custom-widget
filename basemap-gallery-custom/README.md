@@ -65,7 +65,7 @@ folder over the existing widget folder, replacing matching files. Do not put a s
 `your-extensions/widgets`. Start the client again and refresh the app. Existing configured
 basemaps and the existing favorites storage key are unchanged.
 
-Version **1.23.5** is the widget release number, not a change to the Experience Builder
+Version **1.23.6** is the widget release number, not a change to the Experience Builder
 version field. The manifest's existing `exbVersion` value is unchanged. This update does not
 add a library that needs a separate installation.
 
@@ -82,7 +82,7 @@ add a library that needs a separate installation.
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19, 1.20, or 1.21 (all run React 19).
+- ArcGIS Experience Builder Developer Edition 1.19 through 1.22 (all run React 19). Tested on 1.22 (Maps SDK 5.2).
 - Experience Builder 1.18 and earlier run React 18 and are not supported.
 
 ## Installation

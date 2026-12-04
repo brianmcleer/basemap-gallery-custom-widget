@@ -256,7 +256,7 @@ test('Loading and disconnected views retain Help without a stale filter', async 
 })
 
 // Compare: the header button, the slider bar, the gallery badge, and the settings gate.
-async function compareGallery (config = {}) {
+async function compareGallery (config = {}, { withMapComponent = false } = {}) {
   const harness = hookHarness()
   const storage = new Map()
   class TestLayer {
@@ -324,11 +324,15 @@ async function compareGallery (config = {}) {
     removeMany: layers => { for (const l of layers) { const i = mapLayers.indexOf(l); if (i >= 0) mapLayers.splice(i, 1) } }
   }
   const view = { when: async () => {}, map, ui: { add: el => ui.push(el), remove: el => { const i = ui.indexOf(el); if (i >= 0) ui.splice(i, 1) } } }
-  nodes(loadingTree, n => n.type === 'JimuMapViewComponent')[0].props.onActiveViewChange({ id: 'view', view })
+  const children = []
+  const mapComponent = withMapComponent
+    ? { tag: 'arcgis-map', appendChild: el => { children.push(el); el.parentElement = { removeChild: c => { const i = children.indexOf(c); if (i >= 0) children.splice(i, 1); c.removed = true } } } }
+    : undefined
+  nodes(loadingTree, n => n.type === 'JimuMapViewComponent')[0].props.onActiveViewChange({ id: 'view', view, mapComponent })
   render()
   await new Promise(resolve => setImmediate(resolve))
   const settle = async () => { await new Promise(resolve => setImmediate(resolve)); await new Promise(resolve => setImmediate(resolve)); return render() }
-  return { render, settle, props, view, map, mapLayers, ui, swipes }
+  return { render, settle, props, view, map, mapLayers, ui, swipes, mapComponent, children }
 }
 
 const option = (tree, title) => nodes(tree, n => n.props.role === 'option' && n.props['aria-label'].startsWith(title))[0]
@@ -485,4 +489,28 @@ test('Browser shortcuts are left alone and removing the compared basemap from se
   assert.equal(headerParts(tree).compare.props['aria-pressed'], true, 'Compare stays on for a new choice')
   const bar = nodes(tree, n => n.props.className === 'compare-bar')[0]
   assert.ok(text(bar).includes('Choose a basemap'))
+})
+
+test('With the arcgis-map component (ExB 1.21+), the swipe is its child via referenceElement, not on view.ui', async () => {
+  const s = await compareGallery({}, { withMapComponent: true })
+  let tree = s.render()
+  option(tree, 'Streets').props.onClick()
+  tree = s.render()
+  headerParts(tree).compare.props.onClick()
+  tree = s.render()
+  option(tree, 'Imagery').props.onClick()
+  tree = await s.settle()
+  assert.equal(s.swipes.length, 1)
+  const swipe = s.swipes[0]
+  assert.equal(swipe.referenceElement, s.mapComponent)
+  assert.equal(swipe.view, undefined, 'swipe.view is no longer recommended')
+  assert.equal(s.ui.length, 0, 'Not added to the MapView UI')
+  assert.deepEqual(s.children.map(c => c.tag), ['arcgis-swipe'])
+  assert.equal(swipe.startLayers.items.length, 2)
+
+  headerParts(tree).compare.props.onClick()
+  tree = await s.settle()
+  assert.equal(s.children.length, 0, 'Closing compare removes the swipe from the map element')
+  assert.equal(swipe.removed, true)
+  assert.equal(swipe.leadingLayers, undefined, 'Deprecated leadingLayers is not touched on SDK 5.x')
 })

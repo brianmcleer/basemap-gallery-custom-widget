@@ -55,6 +55,8 @@ interface CompareOverlay {
     id: string
     layers: any[]
     swipe?: any
+    /** True when the swipe was attached the pre-1.21 way (swipe.view + view.ui) */
+    swipeOnView?: boolean
     onInput: () => void
     mode: 'swipe' | 'blend'
 }
@@ -105,13 +107,18 @@ function destroySwipe (overlay: CompareOverlay, view: any): void {
     try { swipe.removeEventListener('arcgisSwipeInput', overlay.onInput) } catch {}
     try { swipe.removeEventListener('arcgisSwipeChange', overlay.onInput) } catch {}
     try {
-        if ('startLayers' in swipe) swipe.startLayers = new Collection()
-        if ('leadingLayers' in swipe) swipe.leadingLayers = new Collection()
-        if ('endLayers' in swipe) swipe.endLayers = new Collection()
-        if ('trailingLayers' in swipe) swipe.trailingLayers = new Collection()
+        // startLayers/endLayers since SDK 5.0; leadingLayers/trailingLayers are deprecated
+        // and only touched on an older SDK that lacks the new names
+        if ('startLayers' in swipe) {
+            swipe.startLayers = new Collection()
+            swipe.endLayers = new Collection()
+        } else {
+            swipe.leadingLayers = new Collection()
+            swipe.trailingLayers = new Collection()
+        }
     } catch {}
-    try { swipe.view = null } catch {}
-    try { view?.ui?.remove(swipe) } catch {}
+    try { if (overlay.swipeOnView) swipe.view = null } catch {}
+    try { if (overlay.swipeOnView) view?.ui?.remove(swipe) } catch {}
     try { swipe.parentElement?.removeChild(swipe) } catch {}
     try { swipe.destroy?.() } catch {}
 }
@@ -581,12 +588,24 @@ const Widget = (props: WidgetProps) => {
         swipe.addEventListener('arcgisSwipeChange', onInput)
         letMapEventsThroughSwipe(swipe)
         swipe.addEventListener('arcgisReady', () => { letMapEventsThroughSwipe(swipe) }, { once: true })
-        swipe.view = view
-        view.ui.add(swipe, 'manual')
+        // ExB 1.21+ pattern: a map component is a child of the arcgis-map element with
+        // referenceElement set to it (jimuMapView.mapComponent). Assigning swipe.view and
+        // adding it to view.ui is "no longer recommended" and the MapView UI is slated for
+        // removal in SDK 6.0. Kept only as a fallback for a host without mapComponent.
+        const mapComponent: any = (jimuMapView as any)?.mapComponent
+        if (mapComponent && typeof mapComponent.appendChild === 'function') {
+            swipe.referenceElement = mapComponent
+            mapComponent.appendChild(swipe)
+            overlay.swipeOnView = false
+        } else {
+            swipe.view = view
+            view.ui.add(swipe, 'manual')
+            overlay.swipeOnView = true
+        }
         letMapEventsThroughSwipe(swipe)
         overlay.swipe = swipe
         overlay.onInput = onInput
-    }, [setComparePosition])
+    }, [setComparePosition, jimuMapView])
 
     // Put the chosen basemap on the map. Swipe mode clips it to the left of the divider.
     // Blend mode lays it over the whole map at the slider's opacity.

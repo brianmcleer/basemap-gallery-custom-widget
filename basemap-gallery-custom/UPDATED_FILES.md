@@ -100,6 +100,16 @@ Edit in place and thumbnails from a file.
 - `tests/basemap-url.test.cjs`: 4 new tests.
 - `README.md`, `CHANGELOG.md`, `UPDATED_FILES.md`, version files: 1.23.0.
 
+## 1.23.6
+
+Esri check against Experience Builder 1.22 / Maps SDK 5.2.
+
+- `src/runtime/widget.tsx`: swipe attached through `jimuMapView.mapComponent` and
+  `referenceElement`; teardown no longer sets deprecated `leadingLayers`/`trailingLayers`.
+- `tests/help-ui.test.cjs`: 1 new test.
+- `manifest.json`: `exbVersion` 1.22.0.
+- `README.md`, `CHANGELOG.md`, `UPDATED_FILES.md`, version files: 1.23.6.
+
 ## 1.23.5
 
 No flash of the web map basemap at load.

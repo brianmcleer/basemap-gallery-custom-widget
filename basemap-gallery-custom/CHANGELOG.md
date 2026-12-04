@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.23.6 (2026-12-04)
+
+- Changed: Experience Builder 1.22 (Maps SDK 5.2). `exbVersion` is 1.22.0.
+- Changed: the compare `<arcgis-swipe>` now follows the map component pattern Esri documents for Experience Builder 1.21 and newer: it is added as a child of the `<arcgis-map>` element (`jimuMapView.mapComponent`) with `referenceElement` set to it. Assigning `swipe.view` and adding the swipe to `view.ui` is "no longer recommended", and Maps SDK 6.0 (Q1 2027) removes the UI parts of `MapView`. The old path stays as a fallback when the host has no `mapComponent`.
+- Fixed: closing compare set the deprecated `leadingLayers` and `trailingLayers` on SDK 5.x. Only `startLayers` and `endLayers` are cleared now; the deprecated names are used only on an SDK without the new ones.
+- Tests: 74 pass (1 new: swipe attached to the map component).
+
 ## 1.23.5 (2026-11-17)
 
 - Fixed: at app load the web map's own basemap drew briefly before the gallery's default replaced it. The startup extension now starts loading the default basemap as soon as the app config loads, before the map exists, reacts to the new map view through the app store instead of waiting for the next poll, and sets the basemap once the web map has loaded instead of waiting for the view to finish drawing. If the default is still loading at that point, the web map's basemap layers are hidden until it is ready, and shown again if it fails.
