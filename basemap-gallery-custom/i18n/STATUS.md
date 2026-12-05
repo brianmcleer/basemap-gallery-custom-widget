@@ -7,13 +7,13 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | ar | 251 | 39 | 0 | 0 | 1 | 211 | 0 | 0 | 100% |
 | bg | 251 | 38 | 2 | 0 | 1 | 210 | 0 | 0 | 100% |
 | bs | 251 | 39 | 0 | 0 | 0 | 211 | 0 | 1 | 100% |
-| ca | 251 | 37 | 2 | 0 | 1 | 211 | 0 | 0 | 100% |
+| ca | 251 | 39 | 2 | 0 | 1 | 209 | 0 | 0 | 100% |
 | cs | 251 | 35 | 5 | 0 | 1 | 210 | 0 | 0 | 100% |
 | da | 251 | 37 | 1 | 0 | 1 | 212 | 0 | 0 | 100% |
 | de | 251 | 38 | 0 | 0 | 1 | 212 | 0 | 0 | 100% |
 | el | 251 | 37 | 2 | 0 | 1 | 211 | 0 | 0 | 100% |
 | es | 251 | 37 | 1 | 0 | 1 | 212 | 0 | 0 | 100% |
-| et | 251 | 39 | 0 | 0 | 0 | 212 | 0 | 0 | 100% |
+| et | 251 | 37 | 2 | 0 | 0 | 212 | 0 | 0 | 100% |
 | fi | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
 | fr | 251 | 39 | 0 | 0 | 0 | 212 | 0 | 0 | 100% |
 | he | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
@@ -21,8 +21,8 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | hu | 251 | 37 | 2 | 0 | 0 | 212 | 0 | 0 | 100% |
 | id | 251 | 38 | 0 | 0 | 0 | 213 | 0 | 0 | 100% |
 | it | 251 | 39 | 1 | 0 | 0 | 211 | 0 | 0 | 100% |
-| ja | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
-| ko | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
+| ja | 251 | 42 | 0 | 0 | 0 | 209 | 0 | 0 | 100% |
+| ko | 251 | 42 | 0 | 0 | 0 | 209 | 0 | 0 | 100% |
 | lt | 251 | 36 | 3 | 0 | 0 | 212 | 0 | 0 | 100% |
 | lv | 251 | 38 | 2 | 0 | 0 | 211 | 0 | 0 | 100% |
 | no | 251 | 37 | 2 | 0 | 0 | 212 | 0 | 0 | 100% |
@@ -38,10 +38,10 @@ Coverage counts known catalog entries, not UI wiring or linguistic quality. Run 
 | sv | 251 | 37 | 0 | 0 | 0 | 214 | 0 | 0 | 100% |
 | th | 251 | 39 | 1 | 0 | 0 | 211 | 0 | 0 | 100% |
 | tr | 251 | 39 | 1 | 0 | 0 | 211 | 0 | 0 | 100% |
-| zh-cn | 251 | 38 | 2 | 0 | 0 | 211 | 0 | 0 | 100% |
-| uk | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
+| zh-cn | 251 | 40 | 2 | 0 | 0 | 209 | 0 | 0 | 100% |
+| uk | 251 | 42 | 0 | 0 | 0 | 209 | 0 | 0 | 100% |
 | vi | 251 | 39 | 0 | 0 | 0 | 212 | 0 | 0 | 100% |
-| zh-hk | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
-| zh-tw | 251 | 40 | 0 | 0 | 0 | 211 | 0 | 0 | 100% |
+| zh-hk | 251 | 42 | 0 | 0 | 0 | 209 | 0 | 0 | 100% |
+| zh-tw | 251 | 42 | 0 | 0 | 0 | 209 | 0 | 0 | 100% |
 
 Esri: matched in translations Esri ships with Experience Builder and the ArcGIS Maps SDK. Esri (check): Esri uses more than one wording. Community: reviewed entries from the shared GitHub translation memory. Machine: not reviewed yet. Untranslated strings show in English.

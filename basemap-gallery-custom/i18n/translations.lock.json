@@ -6759,8 +6759,8 @@
         "et": {
           "file": "0a2395d28169",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 18,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -29830,12 +29830,12 @@
         "ca": {
           "file": "830caf56f407",
           "counts": {
-            "esri": 19,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 67,
             "stale": 0,
             "missing": 0
           },
@@ -30074,16 +30074,6 @@
               "t": "Capa d' imatges (serve servei d' imatge enable)",
               "src": "machine",
               "h": "c68ed115e432"
-            },
-            "layerTypeWms": {
-              "t": "WMSComment",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "WMTSComment",
-              "src": "machine",
-              "h": "e05e6e250fa8"
             },
             "titlePlaceholder": {
               "t": "Llegeix des del servei",
@@ -34855,12 +34845,12 @@
         "ja": {
           "file": "b3d263de6f2b",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -35100,16 +35090,6 @@
               "src": "machine",
               "h": "c68ed115e432"
             },
-            "layerTypeWms": {
-              "t": "WMSについて",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "ツイート",
-              "src": "machine",
-              "h": "e05e6e250fa8"
-            },
             "titlePlaceholder": {
               "t": "サービスから読む",
               "src": "machine",
@@ -35210,12 +35190,12 @@
         "ko": {
           "file": "66094be8b895",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -35454,16 +35434,6 @@
               "t": "Imagery 타일 층 (목표 이미지 서비스)",
               "src": "machine",
               "h": "c68ed115e432"
-            },
-            "layerTypeWms": {
-              "t": "사이트맵",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "사이트맵",
-              "src": "machine",
-              "h": "e05e6e250fa8"
             },
             "titlePlaceholder": {
               "t": "서비스에서 읽기",
@@ -40935,12 +40905,12 @@
         "zh-cn": {
           "file": "48f7b94ffcb5",
           "counts": {
-            "esri": 18,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -41180,16 +41150,6 @@
               "src": "machine",
               "h": "c68ed115e432"
             },
-            "layerTypeWms": {
-              "t": "妇女",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "妇女",
-              "src": "machine",
-              "h": "e05e6e250fa8"
-            },
             "titlePlaceholder": {
               "t": "从服务处读取",
               "src": "machine",
@@ -41290,12 +41250,12 @@
         "uk": {
           "file": "662646803767",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -41534,16 +41494,6 @@
               "t": "Шар плитки з зображенням (розкладний дизайн зображення)",
               "src": "machine",
               "h": "c68ed115e432"
-            },
-            "layerTypeWms": {
-              "t": "ВМС",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "ВМТС",
-              "src": "machine",
-              "h": "e05e6e250fa8"
             },
             "titlePlaceholder": {
               "t": "Читати з сервісу",
@@ -42005,12 +41955,12 @@
         "zh-hk": {
           "file": "525262c5877b",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -42249,16 +42199,6 @@
               "t": "影像瓦片層( 刻有影像服務)",
               "src": "machine",
               "h": "c68ed115e432"
-            },
-            "layerTypeWms": {
-              "t": "文字管理",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "月球",
-              "src": "machine",
-              "h": "e05e6e250fa8"
             },
             "titlePlaceholder": {
               "t": "從服務讀取",
@@ -42360,12 +42300,12 @@
         "zh-tw": {
           "file": "525262c5877b",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 66,
             "stale": 0,
             "missing": 0
           },
@@ -42604,16 +42544,6 @@
               "t": "影像瓦片層( 刻有影像服務)",
               "src": "machine",
               "h": "c68ed115e432"
-            },
-            "layerTypeWms": {
-              "t": "文字管理",
-              "src": "machine",
-              "h": "89aa6e8c5aeb"
-            },
-            "layerTypeWmts": {
-              "t": "月球",
-              "src": "machine",
-              "h": "e05e6e250fa8"
             },
             "titlePlaceholder": {
               "t": "從服務讀取",

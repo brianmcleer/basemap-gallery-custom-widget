@@ -30,7 +30,7 @@ https://community.esri.com/t5/experience-builder-custom-widgets/basemap-gallery-
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19, 1.20, or 1.21 (all run React 19).
+- ArcGIS Experience Builder Developer Edition 1.22 (React 19, Maps SDK for JavaScript 5.2). It also runs on 1.19, 1.20 and 1.21.
 - Experience Builder 1.18 and earlier run React 18 and are not supported.
 
 ## Install
