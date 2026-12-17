@@ -4,5 +4,6 @@
   "defaultBasemapId": null,
   "size": "md",
   "displayMode": "grid",
-  "enableCompare": true
+  "enableCompare": true,
+  "compareDirection": "horizontal"
 }

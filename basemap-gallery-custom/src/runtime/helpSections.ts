@@ -54,7 +54,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
     ...(f.compare ? [{
       key: 'compare', icon: 'compare', title: t('helpCompareTitle'), body: [
         t('helpCompareOpen', { compareLabel: t('compareOn') }),
-        t('helpComparePick'), t('helpCompareSlider'), t('helpCompareSwap'),
+        t('helpComparePick'), t('helpCompareSlider'), t('helpCompareDirection'), t('helpCompareSwap'),
         t('helpCompareClose', { closeCompareLabel: t('compareOff') }),
         ...when(f.comparing, 'helpCompareCurrent')
       ]

@@ -46,6 +46,8 @@ interface Config {
     displayMode?: DisplayMode
     /** Show the Compare control. Undefined means on, so existing configs keep working. */
     enableCompare?: boolean
+    /** Swipe divider: 'horizontal' splits left and right (default), 'vertical' splits top and bottom (SDK arcgis-swipe direction) */
+    compareDirection?: CompareDirection
     /** Show the question-mark button that opens the help guide. Undefined means on. */
     showHelp?: boolean
 }
@@ -59,6 +61,12 @@ interface CompareOverlay {
     swipeOnView?: boolean
     onInput: () => void
     mode: 'swipe' | 'blend'
+}
+
+export type CompareDirection = 'horizontal' | 'vertical'
+
+export function normalizeCompareDirection (value: unknown): CompareDirection {
+    return value === 'vertical' ? 'vertical' : 'horizontal'
 }
 
 // Number of basemaps at which the search filter appears
@@ -310,6 +318,14 @@ const Widget = (props: WidgetProps) => {
         comparePositionRef.current = value
         setComparePositionState(value)
     }, [])
+    const configDirection = normalizeCompareDirection(props.config?.compareDirection)
+    const [compareDirection, setCompareDirectionState] = useState<CompareDirection>(configDirection)
+    // Mirror for attachSwipe, which runs after awaits
+    const compareDirectionRef = useRef<CompareDirection>(configDirection)
+    useEffect(() => {
+        compareDirectionRef.current = configDirection
+        setCompareDirectionState(configDirection)
+    }, [configDirection])
     const [compareLoading, setCompareLoading] = useState(false)
     const [compareError, setCompareError] = useState<string>(null)
     const compareRef = useRef<CompareOverlay>(null)
@@ -322,6 +338,10 @@ const Widget = (props: WidgetProps) => {
     const listSizeConfig = LIST_SIZE_CONFIG[size]
     const hasMapWidget = props.useMapWidgetIds?.length === 1
     const enableCompare = props.config?.enableCompare !== false
+    const vertical = compareDirection === 'vertical'
+    // Names of the two sides of the divider: left/right, or top/bottom
+    const sideStart = vertical ? t('compareTop') : t('compareLeft')
+    const sideEnd = vertical ? t('compareBottom') : t('compareRight')
 
     // WCAG 4.1.3 - Announce status changes to screen readers
     const announceStatus = useCallback((message: string) => {
@@ -556,7 +576,7 @@ const Widget = (props: WidgetProps) => {
         }
     }, [jimuMapView])
 
-    // Build the arcgis-swipe element that clips the compare layers to the left side.
+    // Build the arcgis-swipe element that clips the compare layers to the left (or top) side.
     const attachSwipe = useCallback(async (overlay: CompareOverlay, view: any, requestId: number): Promise<void> => {
         if (typeof customElements !== 'undefined' && customElements.whenDefined) {
             await new Promise<void>((resolve, reject) => {
@@ -570,7 +590,7 @@ const Widget = (props: WidgetProps) => {
         if (requestId !== compareRequestRef.current || compareRef.current !== overlay) return
 
         const swipe: any = document.createElement('arcgis-swipe')
-        swipe.direction = 'horizontal'
+        swipe.direction = compareDirectionRef.current
         swipe.position = comparePositionRef.current
         const startLayers = new Collection(overlay.layers)
         if ('startLayers' in swipe || !('leadingLayers' in swipe)) {
@@ -656,7 +676,7 @@ const Widget = (props: WidgetProps) => {
             if (mode === 'swipe') {
                 await attachSwipe(overlay, view, requestId)
                 if (requestId !== compareRequestRef.current) return
-                announceStatus(t('comparingTitleOnTheLeftWith', { title: String(item.title) }))
+                announceStatus(t(compareDirectionRef.current === 'vertical' ? 'comparingTitleOnTopWith' : 'comparingTitleOnTheLeftWith', { title: String(item.title) }))
             } else {
                 announceStatus(t('blendingTitleOverTheCurrentBasemap', { title: String(item.title) }))
             }
@@ -697,7 +717,7 @@ const Widget = (props: WidgetProps) => {
         } else {
             setCompareMode(true)
             setCompareError(null)
-            announceStatus(t('compareOnUsingCompareBlendModeModeChoose', { compareBlendMode: String(compareBlendMode) }))
+            announceStatus(t(compareDirectionRef.current === 'vertical' ? 'compareOnUsingCompareBlendModeModeChooseTop' : 'compareOnUsingCompareBlendModeModeChoose', { compareBlendMode: String(compareBlendMode) }))
         }
     }, [compareMode, stopCompare, announceStatus, compareBlendMode])
 
@@ -733,6 +753,25 @@ const Widget = (props: WidgetProps) => {
             announceStatus(t('switchedToSwipeModeDragThe'))
         }
     }, [compareBlendMode, jimuMapView, attachSwipe, announceStatus, setComparePosition])
+
+    // Switch the divider between left/right and top/bottom. An active swipe is rebuilt in
+    // the new direction; the layers and the divider position stay as they are.
+    const changeCompareDirection = useCallback((direction: CompareDirection) => {
+        if (direction === compareDirectionRef.current) return
+        compareDirectionRef.current = direction
+        setCompareDirectionState(direction)
+        beaconRef.current?.action('compare-direction', direction)
+        announceStatus(t(direction === 'vertical' ? 'dividerTopAndBottom' : 'dividerSideBySide'))
+        const overlay = compareRef.current
+        const view = jimuMapView?.view
+        if (!overlay || !view || overlay.mode !== 'swipe' || !overlay.swipe) return
+        destroySwipe(overlay, view)
+        const requestId = compareRequestRef.current
+        void attachSwipe(overlay, view, requestId).catch(err => {
+            beaconRef.current?.error(err, 'swipe')
+            setCompareError('The swipe divider could not be created.')
+        })
+    }, [jimuMapView, attachSwipe, announceStatus])
 
     const handleCompareSlider = useCallback((e: any) => {
         const value = Number(e?.target?.value)
@@ -1056,6 +1095,11 @@ const Widget = (props: WidgetProps) => {
       border-top: 1px solid var(--ref-palette-neutral-300);
       flex-shrink: 0;
       min-width: 0;
+    }
+
+    .compare-direction {
+      display: flex;
+      gap: 4px;
     }
 
     .compare-labels {
@@ -1614,13 +1658,13 @@ const Widget = (props: WidgetProps) => {
                     )}
                     {!compareItem && !compareError && (
                         <div className='compare-prompt' role='status'>
-                            {compareLoading ? t('compareLoading') : t('comparePrompt')}
+                            {compareLoading ? t('compareLoading') : t(vertical ? 'comparePromptTop' : 'comparePrompt')}
                         </div>
                     )}
                     {compareItem && (
                         <>
                             {/* Mode selector - clean horizontal layout */}
-                            <div style={{ display: 'flex', gap: '8px', alignItems: 'center', marginBottom: '8px', paddingBottom: '8px', borderBottom: '1px solid var(--ref-palette-neutral-300)' }}>
+                            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center', marginBottom: '8px', paddingBottom: '8px', borderBottom: '1px solid var(--ref-palette-neutral-300)' }}>
                                 <span style={{ fontSize: '12px', fontWeight: 600, color: 'var(--ref-palette-neutral-900)', whiteSpace: 'nowrap' }}>{t('comparison')}</span>
                                 <Button
                                     size='sm'
@@ -1642,6 +1686,32 @@ const Widget = (props: WidgetProps) => {
                                 >
                                     {t('blend')}
                                 </Button>
+                                {compareBlendMode === 'swipe' && (
+                                    <div className='compare-direction' role='group' aria-label={t('dividerDirection')}>
+                                        <Button
+                                            size='sm'
+                                            icon
+                                            type={!vertical ? 'primary' : 'secondary'}
+                                            onClick={() => { changeCompareDirection('horizontal') }}
+                                            title={t('dividerSideBySide')}
+                                            aria-label={t('dividerSideBySide')}
+                                            aria-pressed={!vertical}
+                                        >
+                                            <CalciteIcon icon='compare' scale='s' />
+                                        </Button>
+                                        <Button
+                                            size='sm'
+                                            icon
+                                            type={vertical ? 'primary' : 'secondary'}
+                                            onClick={() => { changeCompareDirection('vertical') }}
+                                            title={t('dividerTopAndBottom')}
+                                            aria-label={t('dividerTopAndBottom')}
+                                            aria-pressed={vertical}
+                                        >
+                                            <CalciteIcon icon='compare' scale='s' style={{ transform: 'rotate(90deg)' }} />
+                                        </Button>
+                                    </div>
+                                )}
                                 <span style={{ marginLeft: 'auto', fontSize: '11px', color: 'var(--ref-palette-neutral-900)', fontWeight: 500 }}>
                                     {compareBlendMode === 'blend' && t('opacityComparePosition', { comparePosition: String(comparePosition) })}
                                 </span>
@@ -1650,12 +1720,12 @@ const Widget = (props: WidgetProps) => {
                             {/* Layer labels */}
                             <div className='compare-labels' aria-hidden='true'>
                                 <span className='compare-label' title={compareItem.title}>
-                                    <span className='side'>{compareBlendMode === 'swipe' ? t('compareLeft') : 'Overlay:'}</span>
+                                    <span className='side'>{compareBlendMode === 'swipe' ? sideStart : 'Overlay:'}</span>
                                     <span style={{ fontSize: '11px' }}>{compareItem.title}</span>
                                 </span>
                                 <span className='compare-label right' title={activeItem?.title || ''}>
                                     <span style={{ fontSize: '11px' }}>{activeItem?.title || t('compareCurrent')}</span>
-                                    <span className='side'>{compareBlendMode === 'swipe' ? t('compareRight') : t('base')}</span>
+                                    <span className='side'>{compareBlendMode === 'swipe' ? sideEnd : t('base')}</span>
                                 </span>
                             </div>
 
@@ -1828,9 +1898,9 @@ const Widget = (props: WidgetProps) => {
                                 const thumbBroken = brokenThumbs[item.id]
                                 const tooltipContent = showCompare && compareMode
                                     ? (isActive
-                                        ? t('titleCurrentBasemapShownOnThe', { title: String(item.title) })
+                                        ? t(vertical ? 'titleCurrentBasemapShownOnBottom' : 'titleCurrentBasemapShownOnThe', { title: String(item.title) })
                                         : isComparing
-                                            ? t('titleShownOnTheLeftSide', { title: String(item.title) })
+                                            ? t(vertical ? 'titleShownOnTop' : 'titleShownOnTheLeftSide', { title: String(item.title) })
                                             : t('clickToCompareTitleWithThe', { title: String(item.title) }))
                                     : isActive
                                         ? t('titleCurrentlyActiveBasemapClickTo', { title: String(item.title) })
@@ -1854,7 +1924,7 @@ const Widget = (props: WidgetProps) => {
                                             onKeyDown={(e) => handleKeyDown(e, item, index)}
                                             role='option'
                                             aria-selected={isActive}
-                                            aria-label={__t("titleValueValue2Value3Value4Value5", { title: item.title, value: isActive ? ', currently selected basemap' : '', value2: isComparing ? ', shown on the left side for comparison' : '', value3: isRightSide ? ', shown on the right side for comparison' : '', value4: isFav ? ', favorite' : '', value5: index + 1, length: visibleBasemaps.length })}
+                                            aria-label={__t("titleValueValue2Value3Value4Value5", { title: item.title, value: isActive ? ', currently selected basemap' : '', value2: isComparing ? (vertical ? t('shownOnTopForComparison') : ', shown on the left side for comparison') : '', value3: isRightSide ? (vertical ? t('shownOnBottomForComparison') : ', shown on the right side for comparison') : '', value4: isFav ? ', favorite' : '', value5: index + 1, length: visibleBasemaps.length })}
                                             aria-posinset={index + 1}
                                             aria-setsize={visibleBasemaps.length}
                                             tabIndex={index === tabStopIndex ? 0 : -1}
@@ -1896,27 +1966,27 @@ const Widget = (props: WidgetProps) => {
                                             </button>
                                             {/* Compare badge: this basemap is on the left side of the divider */}
                                             {isComparing && (
-                                                <Tooltip title={t('compareIndicatorLabel')} placement='left'>
+                                                <Tooltip title={t(vertical ? 'compareTopIndicatorLabel' : 'compareIndicatorLabel')} placement='left'>
                                                     <div
                                                         className='compare-indicator'
                                                         aria-hidden='true'
                                                         role='presentation'
                                                     >
                                                         <CalciteIcon icon='compare' scale='s' />
-                                                        {t('compareLeft')}
+                                                        {sideStart}
                                                     </div>
                                                 </Tooltip>
                                             )}
                                             {/* Compare badge: the current basemap is on the right side of the divider */}
                                             {isRightSide && (
-                                                <Tooltip title={t('compareRightIndicatorLabel')} placement='left'>
+                                                <Tooltip title={t(vertical ? 'compareBottomIndicatorLabel' : 'compareRightIndicatorLabel')} placement='left'>
                                                     <div
                                                         className='compare-indicator right'
                                                         aria-hidden='true'
                                                         role='presentation'
                                                     >
                                                         <CalciteIcon icon='compare' scale='s' />
-                                                        {t('compareRight')}
+                                                        {sideEnd}
                                                     </div>
                                                 </Tooltip>
                                             )}

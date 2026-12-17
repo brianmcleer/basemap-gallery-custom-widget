@@ -30,7 +30,8 @@ labeled `secondary` button ("Compare") that becomes `primary` ("Close") while co
 `min-width: 0`); the two buttons keep their size (`flexShrink: 0`). Only the filter is
 gated by `showGallery && showSearch`, and the compare button by `showGallery && enableCompare`,
 so Help remains available while loading, for small galleries, and in empty or error states.
-While compare is on, `.compare-bar` (names of the two sides and the `CalciteSlider`)
+While compare is on, `.compare-bar` (Swipe and Blend buttons, in swipe mode the `.compare-direction`
+buttons for left/right or top/bottom, names of the two sides and the `CalciteSlider`)
 sits directly under the header. The first-run hint remains below these rows. Keep the filter in the header rather
 than reintroducing a second search row above the cards.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.24.0 (2026-12-17)
+
+- Added: top and bottom compare divider. Two buttons in the compare bar (swipe mode) switch the divider between left and right and top and bottom while comparing; the divider is rebuilt in the new direction with the same layers and position. A new **Compare divider** setting under Appearance picks which one compare starts with (default left and right), and XML export and import carry it as `<compareDirection>`. Side badges, the prompt, tooltips, screen reader labels and announcements say Top and Bottom in that mode.
+- Help: one new compare line about the divider buttons.
+- Translations: 15 new runtime strings and 4 new settings strings. Run `exb-i18n sync` before publishing.
+- Tests: 77 pass (3 new: top and bottom with live switching, the default stays left and right, settings select with XML round trip).
+
 ## 1.23.6 (2026-12-04)
 
 - Changed: Experience Builder 1.22 (Maps SDK 5.2). `exbVersion` is 1.22.0.

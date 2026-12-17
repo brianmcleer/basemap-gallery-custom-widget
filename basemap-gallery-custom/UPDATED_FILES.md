@@ -100,6 +100,19 @@ Edit in place and thumbnails from a file.
 - `tests/basemap-url.test.cjs`: 4 new tests.
 - `README.md`, `CHANGELOG.md`, `UPDATED_FILES.md`, version files: 1.23.0.
 
+## 1.24.0
+
+Top and bottom compare divider.
+
+- `src/runtime/widget.tsx`: `compareDirection` config and state, divider buttons in the
+  compare bar, side names follow the direction, swipe rebuilt on switch.
+- `src/runtime/translations/default.ts`, `src/runtime/helpSections.ts`: new strings and help line.
+- `src/setting/setting.tsx`, `src/setting/translations/default.ts`: Compare divider select,
+  `<compareDirection>` XML export and import.
+- `config.json`: `compareDirection: "horizontal"`.
+- `tests/help-ui.test.cjs`, `tests/basemap-url.test.cjs`: 3 new tests.
+- `README.md`, `CHANGELOG.md`, `UPDATED_FILES.md`, version files: 1.24.0.
+
 ## 1.23.6
 
 Esri check against Experience Builder 1.22 / Maps SDK 5.2.

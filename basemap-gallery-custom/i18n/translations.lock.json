@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "8c121e6528b3",
-      "keys": 163,
+      "en": "a56961665f6b",
+      "keys": 178,
       "hashes": {
         "_widgetLabel": "082788e57dd7",
         "helpTitle": "c47ae15370cf",
@@ -38,6 +38,15 @@
         "compareSliderLabel": "2f4c84662d6a",
         "compareIndicatorLabel": "0db8f7c1c0ec",
         "compareRightIndicatorLabel": "6092bc18462e",
+        "compareTop": "cae0435c41e8",
+        "compareBottom": "cce7f2f2f0dc",
+        "comparePromptTop": "737f97daf51b",
+        "compareTopIndicatorLabel": "bb023eb31022",
+        "compareBottomIndicatorLabel": "f316a4959a88",
+        "dividerDirection": "dab64de18d4d",
+        "dividerSideBySide": "6030d851104f",
+        "dividerTopAndBottom": "d3ad8d450000",
+        "helpCompareDirection": "079657efc78c",
         "helpStartTitle": "789320b4831d",
         "helpStartGrid": "14300e5f1b42",
         "helpStartList": "7d5928ff8f31",
@@ -113,6 +122,12 @@
         "loadedCountBasemapsLoadedFailedNoteUseArrow": "8d08078322d8",
         "loadedCountBasemapLoadedFailedNoteUseArrow": "14ed6d6e817e",
         "loadingTitleForComparison": "cc4feae47681",
+        "comparingTitleOnTopWith": "2acaa7000c44",
+        "compareOnUsingCompareBlendModeModeChooseTop": "e4f8bc31b66e",
+        "titleCurrentBasemapShownOnBottom": "8afb60e42914",
+        "titleShownOnTop": "2e9a75f969c2",
+        "shownOnTopForComparison": "84fd86d3a5fa",
+        "shownOnBottomForComparison": "306a42a50b1e",
         "comparingTitleOnTheLeftWith": "2b777e33f9d9",
         "blendingTitleOverTheCurrentBasemap": "4560d01543ca",
         "titleCouldNotBeLoadedFor": "87d96861e6ef",
@@ -172,16 +187,16 @@
       },
       "locales": {
         "ar": {
-          "file": "4da3efb11189",
+          "file": "9e51d61fa7d5",
           "counts": {
-            "esri": 19,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -907,16 +922,16 @@
           }
         },
         "bg": {
-          "file": "0ea1cd49c55d",
+          "file": "8b787ce0d225",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 142,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -1637,16 +1652,16 @@
           }
         },
         "bs": {
-          "file": "eacaad019e87",
+          "file": "ef3a527ab2bd",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 142,
             "stale": 0,
-            "missing": 1
+            "missing": 14
           },
           "entries": {
             "_widgetLabel": {
@@ -2362,16 +2377,16 @@
           }
         },
         "ca": {
-          "file": "d7e6d4d144b1",
+          "file": "7870a76770df",
           "counts": {
             "esri": 18,
-            "esri-check": 2,
+            "esri-check": 4,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 142,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -3092,16 +3107,16 @@
           }
         },
         "cs": {
-          "file": "39f42e1af779",
+          "file": "e2dc3ec0471c",
           "counts": {
             "esri": 18,
-            "esri-check": 2,
+            "esri-check": 4,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 142,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -3822,16 +3837,16 @@
           }
         },
         "da": {
-          "file": "44372dcd7cc4",
+          "file": "30a62d72233b",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
-            "machine": 143,
+            "machine": 144,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -3938,6 +3953,11 @@
               "t": "Nuværende basemap, vist på højre side af divideren",
               "src": "machine",
               "h": "6092bc18462e"
+            },
+            "compareTop": {
+              "t": "Top",
+              "src": "machine",
+              "h": "cae0435c41e8"
             },
             "helpStartGrid": {
               "t": "Se billederne og navnene i galleriet.",
@@ -4557,16 +4577,16 @@
           }
         },
         "de": {
-          "file": "42a853e51819",
+          "file": "f5f7c75a0221",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 142,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -5287,16 +5307,16 @@
           }
         },
         "el": {
-          "file": "6571064fedd1",
+          "file": "6c93afcf605c",
           "counts": {
-            "esri": 19,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -6022,16 +6042,16 @@
           }
         },
         "es": {
-          "file": "7d2c7aa97c74",
+          "file": "9d9eaa7f4dfd",
           "counts": {
             "esri": 19,
-            "esri-check": 0,
+            "esri-check": 2,
             "community": 0,
             "manual": 1,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -6757,16 +6777,16 @@
           }
         },
         "et": {
-          "file": "0a2395d28169",
+          "file": "1e10184fb7dc",
           "counts": {
-            "esri": 18,
-            "esri-check": 2,
+            "esri": 19,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -7487,16 +7507,16 @@
           }
         },
         "fi": {
-          "file": "7a823ffa361f",
+          "file": "99e6d4e8a420",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -8217,16 +8237,16 @@
           }
         },
         "fr": {
-          "file": "57f03942b6fd",
+          "file": "83b8335a9936",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -8947,16 +8967,16 @@
           }
         },
         "he": {
-          "file": "5082f50997ab",
+          "file": "449499cb1240",
           "counts": {
             "esri": 20,
-            "esri-check": 0,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -9677,16 +9697,16 @@
           }
         },
         "hr": {
-          "file": "11eedb95ba05",
+          "file": "e4045b4c6241",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -10407,16 +10427,16 @@
           }
         },
         "hu": {
-          "file": "1f4180039a54",
+          "file": "049fd9cc12fd",
           "counts": {
-            "esri": 18,
+            "esri": 20,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -11137,16 +11157,16 @@
           }
         },
         "id": {
-          "file": "4b3a804e2db0",
+          "file": "96da39f0ba07",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -11867,16 +11887,16 @@
           }
         },
         "it": {
-          "file": "5c67191479ea",
+          "file": "55a2577717a7",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -12597,16 +12617,16 @@
           }
         },
         "ja": {
-          "file": "ca8f19cfc09a",
+          "file": "a964fa57f275",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -13327,16 +13347,16 @@
           }
         },
         "ko": {
-          "file": "d9d96b1c0636",
+          "file": "ed445a08b614",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -14057,16 +14077,16 @@
           }
         },
         "lt": {
-          "file": "22616807cdb9",
+          "file": "929ec92349fa",
           "counts": {
-            "esri": 18,
-            "esri-check": 2,
+            "esri": 19,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -14787,16 +14807,16 @@
           }
         },
         "lv": {
-          "file": "22d6b1692a46",
+          "file": "53d9d7075fd2",
           "counts": {
             "esri": 20,
-            "esri-check": 0,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -15517,16 +15537,16 @@
           }
         },
         "no": {
-          "file": "4a684771428f",
+          "file": "f47bb416a587",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -16247,16 +16267,16 @@
           }
         },
         "nl": {
-          "file": "f4657e3da6ae",
+          "file": "c5f2b70ad854",
           "counts": {
-            "esri": 19,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 144,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -16982,16 +17002,16 @@
           }
         },
         "pl": {
-          "file": "bd293b4157bd",
+          "file": "c752917231f2",
           "counts": {
             "esri": 18,
-            "esri-check": 2,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -17712,16 +17732,16 @@
           }
         },
         "pt-br": {
-          "file": "0395973aa636",
+          "file": "499fa538d3c6",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -18442,16 +18462,16 @@
           }
         },
         "pt-pt": {
-          "file": "523b19a67c7f",
+          "file": "61d0f41c0a5b",
           "counts": {
-            "esri": 19,
+            "esri": 21,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -19172,16 +19192,16 @@
           }
         },
         "ro": {
-          "file": "19915de35f0f",
+          "file": "2ee9bf96d560",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -19902,16 +19922,16 @@
           }
         },
         "ru": {
-          "file": "510f44054735",
+          "file": "7bce344625a4",
           "counts": {
             "esri": 18,
-            "esri-check": 2,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -20632,16 +20652,16 @@
           }
         },
         "sk": {
-          "file": "c2e902554368",
+          "file": "f5bf6e132de7",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -21362,16 +21382,16 @@
           }
         },
         "sl": {
-          "file": "37756283cd5d",
+          "file": "5094496fe929",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -22092,16 +22112,16 @@
           }
         },
         "sr": {
-          "file": "fcd4f3883e7b",
+          "file": "06c6a932b800",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 141,
             "stale": 0,
-            "missing": 2
+            "missing": 15
           },
           "entries": {
             "_widgetLabel": {
@@ -22812,16 +22832,16 @@
           }
         },
         "sv": {
-          "file": "10ba11e51d55",
+          "file": "0037da181dd3",
           "counts": {
-            "esri": 18,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 145,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -23552,16 +23572,16 @@
           }
         },
         "th": {
-          "file": "1f230dc59518",
+          "file": "35bf888e605e",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -24282,16 +24302,16 @@
           }
         },
         "tr": {
-          "file": "295fc88f9302",
+          "file": "037fb7e86257",
           "counts": {
             "esri": 20,
-            "esri-check": 0,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -25012,16 +25032,16 @@
           }
         },
         "zh-cn": {
-          "file": "c5be3269d234",
+          "file": "d61fa7acb27b",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -25742,16 +25762,16 @@
           }
         },
         "uk": {
-          "file": "5e59ab0cbf10",
+          "file": "b42d2a055529",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -26472,16 +26492,16 @@
           }
         },
         "vi": {
-          "file": "f06938004650",
+          "file": "959b21c867d6",
           "counts": {
-            "esri": 20,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -27202,16 +27222,16 @@
           }
         },
         "zh-hk": {
-          "file": "ddb1d2e8cc0e",
+          "file": "1c4ca08ab03b",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -27932,16 +27952,16 @@
           }
         },
         "zh-tw": {
-          "file": "ddb1d2e8cc0e",
+          "file": "1c4ca08ab03b",
           "counts": {
-            "esri": 20,
-            "esri-check": 0,
+            "esri": 21,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
             "machine": 143,
             "stale": 0,
-            "missing": 0
+            "missing": 13
           },
           "entries": {
             "_widgetLabel": {
@@ -28664,14 +28684,18 @@
       }
     },
     "setting": {
-      "en": "a3e24bb20067",
-      "keys": 88,
+      "en": "444630f72df4",
+      "keys": 92,
       "hashes": {
         "map": "ab478f3efc84",
         "appearance": "41def7a0febe",
         "displayMode": "ab106677edc7",
         "displaySize": "237f890bcdf0",
         "compareBasemaps": "01b7f5d1c4c3",
+        "compareDivider": "a7f3b718d20d",
+        "compareDividerHint": "e734feb937b0",
+        "compareDividerLeftRight": "a94731e6f42f",
+        "compareDividerTopBottom": "c6b7bf0377f3",
         "showTheCompareButtonWhichPlaces": "755f7b70754a",
         "portalSource": "66fb1ef3138b",
         "useCustomPortal": "ff2f3f70405b",
@@ -28758,16 +28782,16 @@
       },
       "locales": {
         "ar": {
-          "file": "9217b7d0a158",
+          "file": "e19e7af88e99",
           "counts": {
-            "esri": 20,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -28784,6 +28808,11 @@
               "t": "نسق أساسي",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "اليسار واليمين",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "اظهر الزر المقارن الذي يضع مقياساً ثانياً على الخريطة",
@@ -29113,16 +29142,16 @@
           }
         },
         "bg": {
-          "file": "dde7656f7826",
+          "file": "4cbef9a30799",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -29139,6 +29168,11 @@
               "t": "Сравняване на базовите масти",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Ляво и дясно",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Показване на бутона за сравнение, който поставя втора базова карта на картата зад влачеща се делител",
@@ -29468,16 +29502,16 @@
           }
         },
         "bs": {
-          "file": "58d48e947d22",
+          "file": "d0e22f1343bc",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -29494,6 +29528,11 @@
               "t": "Usporedi bazemape",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Lijevo i desno",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Pokaži dugme za poređenje koje postavlja drugu baznu mapu na kartu iza razdjelnika koji se može pomjeriti",
@@ -29828,16 +29867,16 @@
           }
         },
         "ca": {
-          "file": "830caf56f407",
+          "file": "09118916f1a8",
           "counts": {
-            "esri": 21,
+            "esri": 22,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 67,
+            "machine": 68,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -29854,6 +29893,11 @@
               "t": "Compara els mapes base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Esquerra i dreta",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Mostra el botó de comparació, el qual col· loca un segon mapa base en el mapa darrere d' un divisor arrossegable",
@@ -30178,16 +30222,16 @@
           }
         },
         "cs": {
-          "file": "adfb719c9bd4",
+          "file": "02588030c75c",
           "counts": {
-            "esri": 17,
+            "esri": 18,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -30204,6 +30248,11 @@
               "t": "Porovnat základní hodnoty",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Levá a pravá",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Zobrazit porovnávací tlačítko, které umístí druhý basemap na mapě za draggable dělič",
@@ -30533,16 +30582,16 @@
           }
         },
         "da": {
-          "file": "5bf7097d3889",
+          "file": "4b3acdf66a71",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -30559,6 +30608,11 @@
               "t": "Sammenlign basemaps",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Venstre og højre",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Vis sammenligningsknappen, som placerer en anden basemap på kortet bag en draggbar divider",
@@ -30893,16 +30947,16 @@
           }
         },
         "de": {
-          "file": "e70595cc2e36",
+          "file": "569ef0943097",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 70,
+            "machine": 71,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -30919,6 +30973,11 @@
               "t": "Vergleichen Sie Basemaps",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Links und rechts",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Zeigen Sie die Schaltfläche \"Vergleichen\" an, die eine zweite Basemap auf der Karte hinter einem Draggable-Teiler platziert",
@@ -31258,16 +31317,16 @@
           }
         },
         "el": {
-          "file": "0eee01dc7397",
+          "file": "d73bae289e11",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -31284,6 +31343,11 @@
               "t": "Σύγκριση χαρτών βάσης",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Αριστερά και δεξιά",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Εμφάνιση του κουμπιού σύγκρισης, το οποίο τοποθετεί ένα δεύτερο basemap στο χάρτη πίσω από ένα draggable διαχωριστικό",
@@ -31613,16 +31677,16 @@
           }
         },
         "es": {
-          "file": "2a15cabd19ed",
+          "file": "6fdab22b7d22",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -31639,6 +31703,11 @@
               "t": "Comparar mapas base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Izquierda y derecha",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Mostrar el botón de comparación, que coloca un segundo mapa base en el mapa detrás de un separador arrastrable",
@@ -31973,16 +32042,16 @@
           }
         },
         "et": {
-          "file": "0342a9ca8d4b",
+          "file": "b13c860e2290",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -31999,6 +32068,11 @@
               "t": "Võrdle aluskaarte",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Vasak ja parem",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Võrdlemisnupu näitamine, mis asetab lohistatava jagaja taha kaardile teise aluskaardi",
@@ -32333,16 +32407,16 @@
           }
         },
         "fi": {
-          "file": "e6d6a5192c22",
+          "file": "1ccb13b4d868",
           "counts": {
-            "esri": 20,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -32359,6 +32433,11 @@
               "t": "Vertaa pohjakarttoja",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Vasen ja oikea",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Näytä vertailupainike, joka asettaa toisen pohjakartta kartalle vetävän jakajan taakse",
@@ -32688,16 +32767,16 @@
           }
         },
         "fr": {
-          "file": "6a6f86a098ab",
+          "file": "a31b18a42dd4",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -32714,6 +32793,11 @@
               "t": "Comparer les cartes de base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Gauche et droite",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Afficher le bouton de comparaison, qui place une deuxième carte de base sur la carte derrière un diviseur draggable",
@@ -33048,16 +33132,16 @@
           }
         },
         "he": {
-          "file": "3464353740ef",
+          "file": "167251bf3944",
           "counts": {
-            "esri": 20,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -33074,6 +33158,11 @@
               "t": "השוואת בסיס",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "ימין ושמאל",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "הצג את הלחצן השווה, אשר מציב מפת בסיס שנייה על המפה מאחורי מפיץ גורר",
@@ -33403,16 +33492,16 @@
           }
         },
         "hr": {
-          "file": "54816858ac34",
+          "file": "a8ab2363bb10",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -33429,6 +33518,11 @@
               "t": "Usporedi bazne mape",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Lijevo i desno",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Prikaži gumb za usporedbu, koji postavlja drugu bazu na kartu iza razdjelnika za vuču",
@@ -33763,16 +33857,16 @@
           }
         },
         "hu": {
-          "file": "37e881dfd929",
+          "file": "b6a8d8b2779f",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -33789,6 +33883,11 @@
               "t": "Összehasonlítás alapképek",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Bal és jobb",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Az összehasonlító gomb megjelenítése, amely egy második alaplapot helyez el a térképen egy draggable megosztó mögött",
@@ -34123,16 +34222,16 @@
           }
         },
         "id": {
-          "file": "040d32fe2618",
+          "file": "a06bcd428b5b",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 70,
+            "machine": 71,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -34149,6 +34248,11 @@
               "t": "Compare basemap",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Kiri dan Kanan",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Tampilkan tombol perbandingan, yang menempatkan basemap kedua di peta belakang pembagi yang dapat dilepas",
@@ -34488,16 +34592,16 @@
           }
         },
         "it": {
-          "file": "b10d42e9c660",
+          "file": "e72d34365fcf",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -34514,6 +34618,11 @@
               "t": "Confronta le mappe di base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Sinistra e destra",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Mostra il pulsante di confronto, che posiziona una seconda mappa di base sulla mappa dietro un divisore trascinabile",
@@ -34843,16 +34952,16 @@
           }
         },
         "ja": {
-          "file": "b3d263de6f2b",
+          "file": "54ee99f1257f",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -34869,6 +34978,11 @@
               "t": "ベースマップの比較",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "左右",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "ドラッグ可能なディバイダーの背後にあるマップに2番目のベースマップを配置する比較ボタンを表示する",
@@ -35188,16 +35302,16 @@
           }
         },
         "ko": {
-          "file": "66094be8b895",
+          "file": "98e6c502efd8",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -35214,6 +35328,11 @@
               "t": "Basemaps 비교",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "왼쪽 및 오른쪽",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "의 비교 버튼을 표시, 의 두 번째 basemap 의 지도 뒤에 드래그 가능 배당",
@@ -35533,16 +35652,16 @@
           }
         },
         "lt": {
-          "file": "3986387d2070",
+          "file": "9ea117fe9351",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -35559,6 +35678,11 @@
               "t": "Palyginti basemaps",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Kairė ir dešinė",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Rodyti palyginimo mygtuką, kuris ant žemėlapio uždeda antrą basemap už dragable daliklis",
@@ -35893,16 +36017,16 @@
           }
         },
         "lv": {
-          "file": "51a13a6cdc47",
+          "file": "2da66b83e84f",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -35919,6 +36043,11 @@
               "t": "Salīdzināt bāzes kartes",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Kreisais un labais",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Rādīt salīdzināšanas pogu, kas noliek otru bāzes karti uz kartes aiz vilkamā dalītāja",
@@ -36248,16 +36377,16 @@
           }
         },
         "no": {
-          "file": "bef64a5cf888",
+          "file": "275c1ffe6de1",
           "counts": {
-            "esri": 17,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -36274,6 +36403,11 @@
               "t": "Sammenlign basekart",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Venstre og høyre",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Vis sammenligningsknappen, som plasserer et andre basiskart på kartet bak en drabar deler",
@@ -36608,16 +36742,16 @@
           }
         },
         "nl": {
-          "file": "5dacba4700b5",
+          "file": "16efcfa62f42",
           "counts": {
-            "esri": 17,
+            "esri": 18,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 70,
+            "machine": 71,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -36634,6 +36768,11 @@
               "t": "Basemaps vergelijken",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Links en rechts",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Toon de vergelijkingsknop, die een tweede honkkaart op de kaart achter een sleepbare divider plaatst",
@@ -36973,16 +37112,16 @@
           }
         },
         "pl": {
-          "file": "d031d63ce00f",
+          "file": "5e0d8cda472b",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -36999,6 +37138,11 @@
               "t": "Porównaj mapy bazowe",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Lewa i prawa",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Pokaż przycisk porównania, który umieszcza drugi basemap na mapie za przeciągającym dzielnikiem",
@@ -37328,16 +37472,16 @@
           }
         },
         "pt-br": {
-          "file": "c0d4a9b855bc",
+          "file": "fb44101b865a",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -37354,6 +37498,11 @@
               "t": "Compare mapas de base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Esquerda e direita",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Mostre o botão de comparação, que coloca um segundo mapa no mapa atrás de um divisor arrastável.",
@@ -37688,16 +37837,16 @@
           }
         },
         "pt-pt": {
-          "file": "8787dad357a5",
+          "file": "ff045ad62e3b",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -37714,6 +37863,11 @@
               "t": "Comparar os mapas de base",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Esquerda e direita",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Mostra o botão de comparação, que coloca um segundo mapa de base no mapa atrás de um divisor arrastável",
@@ -38048,16 +38202,16 @@
           }
         },
         "ro": {
-          "file": "08315b98816b",
+          "file": "50117a00d05e",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -38074,6 +38228,11 @@
               "t": "Compară bazale",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Stânga şi dreapta.",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Afișează butonul de comparare, care plasează o a doua bază pe hartă în spatele unui separator dragable",
@@ -38408,16 +38567,16 @@
           }
         },
         "ru": {
-          "file": "e852670ecb1c",
+          "file": "6c3a06d7924a",
           "counts": {
-            "esri": 18,
+            "esri": 19,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -38434,6 +38593,11 @@
               "t": "Сравнение базовых карт",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Слева и справа",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Покажите кнопку сравнения, которая размещает вторую базовую карту на карте за перетаскивающимся делителем",
@@ -38763,16 +38927,16 @@
           }
         },
         "sk": {
-          "file": "0bd48a09b4c0",
+          "file": "0b522bbc231f",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 3
           },
           "entries": {
             "displayMode": {
@@ -38789,6 +38953,11 @@
               "t": "Porovnať basemapy",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Ľavá a pravá",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Zobraziť tlačidlo pre porovnanie, ktoré umiestni druhú mapu na mapu za ťahateľným deličom",
@@ -39118,16 +39287,16 @@
           }
         },
         "sl": {
-          "file": "811bfb4eed5e",
+          "file": "7a42bca1e84d",
           "counts": {
-            "esri": 17,
+            "esri": 18,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 1
+            "missing": 3
           },
           "entries": {
             "displayMode": {
@@ -39144,6 +39313,11 @@
               "t": "Primerjaj osnovne zemljevide",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Leva in desna",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Prikaži gumb za primerjanje, ki postavi drugo osnovno karto na zemljevidu za razdelilnikom, ki se lahko vleče",
@@ -39473,16 +39647,16 @@
           }
         },
         "sr": {
-          "file": "9926f84a3902",
+          "file": "445acf8aa837",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -39499,6 +39673,11 @@
               "t": "Упореди баземапе",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Levo i desno.",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Prikaži dugme za upoređivanje, koje postavlja drugu baznu mapu na mapi iza povlačnog dividera",
@@ -39833,16 +40012,16 @@
           }
         },
         "sv": {
-          "file": "8ae3ecc9ce39",
+          "file": "c81506aa9bd4",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -39859,6 +40038,11 @@
               "t": "Jämför basemaps",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Vänster och höger",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Visa jämförknappen, som placerar en andra baskarta på kartan bakom en draggable divider",
@@ -40193,16 +40377,16 @@
           }
         },
         "th": {
-          "file": "39a5d0e202a4",
+          "file": "f49f3164124a",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -40219,6 +40403,11 @@
               "t": "เปรียบเทียบฐานแมพ",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "ซ้ายและขวา",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "แสดงปุ่มเปรียบเทียบซึ่งวางฐานที่สองบนแผนที่หลังตัวแบ่งที่ลากได้",
@@ -40548,16 +40737,16 @@
           }
         },
         "tr": {
-          "file": "f28664ae3255",
+          "file": "a9d56885b5d6",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 68,
+            "machine": 69,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -40574,6 +40763,11 @@
               "t": "Karşılaştırma üssümps",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Sol ve sağ",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Karşılaştırma düğmesine gösterin, ki bu, sürükleyilebilir bir bölmenin arkasındaki haritada ikinci bir bazmap yer alır.",
@@ -40903,16 +41097,16 @@
           }
         },
         "zh-cn": {
-          "file": "48f7b94ffcb5",
+          "file": "1073dd2055c7",
           "counts": {
-            "esri": 20,
+            "esri": 21,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -40929,6 +41123,11 @@
               "t": "比较底图",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "左右两侧",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "显示比较按钮, 在可拖动分隔器后面的地图上设置第二个底图",
@@ -41248,16 +41447,16 @@
           }
         },
         "uk": {
-          "file": "662646803767",
+          "file": "8370777999d8",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -41274,6 +41473,11 @@
               "t": "Порівняйте базові карти",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Ліворуч і право",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Показати кнопку порівняння, яка розміщує другу базову карту на карті за перетягуванням дивідора",
@@ -41593,16 +41797,16 @@
           }
         },
         "vi": {
-          "file": "b2e211721cca",
+          "file": "70300b3a16a2",
           "counts": {
-            "esri": 19,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 69,
+            "machine": 70,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -41619,6 +41823,11 @@
               "t": "So sánh sơ đồ cơ bản",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "Trái và phải",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "Hiển thị nút so sánh, đặt một sơ đồ cơ sở thứ hai trên bản đồ đằng sau một bộ chia có thể kéo",
@@ -41953,16 +42162,16 @@
           }
         },
         "zh-hk": {
-          "file": "525262c5877b",
+          "file": "1c15aa744cab",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -41979,6 +42188,11 @@
               "t": "比較底圖",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "左右",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "顯示比對按鈕, 將二底圖放在地圖上可拖曳的分割符后面",
@@ -42298,16 +42512,16 @@
           }
         },
         "zh-tw": {
-          "file": "525262c5877b",
+          "file": "1c15aa744cab",
           "counts": {
-            "esri": 22,
+            "esri": 23,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 66,
+            "machine": 67,
             "stale": 0,
-            "missing": 0
+            "missing": 2
           },
           "entries": {
             "displayMode": {
@@ -42324,6 +42538,11 @@
               "t": "比較底圖",
               "src": "machine",
               "h": "01b7f5d1c4c3"
+            },
+            "compareDividerLeftRight": {
+              "t": "左右",
+              "src": "machine",
+              "h": "a94731e6f42f"
             },
             "showTheCompareButtonWhichPlaces": {
               "t": "顯示比對按鈕, 將二底圖放在地圖上可拖曳的分割符后面",

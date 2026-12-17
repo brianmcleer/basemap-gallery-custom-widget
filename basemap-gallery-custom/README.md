@@ -65,7 +65,7 @@ folder over the existing widget folder, replacing matching files. Do not put a s
 `your-extensions/widgets`. Start the client again and refresh the app. Existing configured
 basemaps and the existing favorites storage key are unchanged.
 
-Version **1.23.6** is the widget release number, not a change to the Experience Builder
+Version **1.24.0** is the widget release number, not a change to the Experience Builder
 version field. The manifest's existing `exbVersion` value is unchanged. This update does not
 add a library that needs a separate installation.
 
@@ -155,6 +155,14 @@ Closing compare removes the extra layers and the divider and leaves the map on i
 current basemap. Compare never changes the saved web map. The **Compare basemaps**
 switch in the Appearance settings hides the control; exported XML includes
 `<enableCompare>false</enableCompare>` only when it is off.
+
+The divider splits the map left and right by default. The **Compare divider** setting
+(Appearance, shown while compare is on) can start it as top and bottom instead, and in
+swipe mode two buttons in the compare bar switch it while comparing. Top and bottom puts the
+chosen basemap on top (`<arcgis-swipe direction="vertical">`); the badges, prompts and
+screen reader labels say Top and Bottom. Switching rebuilds the divider without reloading
+the layers and keeps its position. Exported XML includes
+`<compareDirection>vertical</compareDirection>` only when top and bottom is the start.
 
 ## Basemaps from a service URL
 

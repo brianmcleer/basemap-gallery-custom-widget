@@ -86,6 +86,7 @@ interface Config {
     size?: SizeOption
     displayMode?: DisplayMode
     enableCompare?: boolean
+    compareDirection?: 'horizontal' | 'vertical'
     showHelp?: boolean
 }
 
@@ -212,6 +213,9 @@ const Setting = (props: SettingProps) => {
             xml += `  <displayMode>${escapeXml(props.config.displayMode)}</displayMode>\n`
         }
 
+        if (props.config?.compareDirection === 'vertical') {
+            xml += '  <compareDirection>vertical</compareDirection>\n'
+        }
         if (props.config?.enableCompare === false) {
             xml += '  <enableCompare>false</enableCompare>\n'
         }
@@ -249,7 +253,7 @@ const Setting = (props: SettingProps) => {
             .replace(/'/g, '&apos;')
     }
 
-    const parseXml = (xmlString: string): { portalUrl?: string, defaultBasemapId?: string, size?: SizeOption, displayMode?: DisplayMode, enableCompare?: boolean, basemaps: BasemapItem[] } | null => {
+    const parseXml = (xmlString: string): { portalUrl?: string, defaultBasemapId?: string, size?: SizeOption, displayMode?: DisplayMode, enableCompare?: boolean, compareDirection?: 'horizontal' | 'vertical', basemaps: BasemapItem[] } | null => {
         try {
             const parser = new DOMParser()
             const doc = parser.parseFromString(xmlString, 'text/xml')
@@ -264,7 +268,7 @@ const Setting = (props: SettingProps) => {
                 throw new Error('Missing BasemapGalleryConfig root element')
             }
 
-            const result: { portalUrl?: string, defaultBasemapId?: string, size?: SizeOption, displayMode?: DisplayMode, enableCompare?: boolean, basemaps: BasemapItem[] } = {
+            const result: { portalUrl?: string, defaultBasemapId?: string, size?: SizeOption, displayMode?: DisplayMode, enableCompare?: boolean, compareDirection?: 'horizontal' | 'vertical', basemaps: BasemapItem[] } = {
                 basemaps: []
             }
 
@@ -291,6 +295,14 @@ const Setting = (props: SettingProps) => {
                 const displayModeValue = displayModeEl.textContent.trim() as DisplayMode
                 if (['grid', 'list'].includes(displayModeValue)) {
                     result.displayMode = displayModeValue
+                }
+            }
+
+            const compareDirectionEl = root.querySelector('compareDirection')
+            if (compareDirectionEl?.textContent) {
+                const directionValue = compareDirectionEl.textContent.trim().toLowerCase()
+                if (directionValue === 'horizontal' || directionValue === 'vertical') {
+                    result.compareDirection = directionValue
                 }
             }
 
@@ -401,6 +413,8 @@ const Setting = (props: SettingProps) => {
 
         // Missing element means the exporting app used the default (on)
         newConfig = newConfig.set('enableCompare', parsed.enableCompare !== false)
+        // Missing element means the exporting app used the default (left and right)
+        newConfig = newConfig.set('compareDirection', parsed.compareDirection || 'horizontal')
 
         props.onSettingChange({
             id: props.id,
@@ -572,6 +586,13 @@ const Setting = (props: SettingProps) => {
         props.onSettingChange({
             id: props.id,
             config: props.config.set('enableCompare', evt.target.checked)
+        })
+    }
+
+    const handleCompareDirectionChange = (evt: React.ChangeEvent<HTMLSelectElement>) => {
+        props.onSettingChange({
+            id: props.id,
+            config: props.config.set('compareDirection', evt.target.value === 'vertical' ? 'vertical' : 'horizontal')
         })
     }
 
@@ -1430,6 +1451,21 @@ const Setting = (props: SettingProps) => {
                             aria-label={t('showTheCompareButtonWhichPlaces')}
                         />
                     </SettingRow>
+
+                    {props.config?.enableCompare !== false && (
+                        <SettingRow label={t('compareDivider')} flow='no-wrap'>
+                            <Select
+                                value={props.config?.compareDirection === 'vertical' ? 'vertical' : 'horizontal'}
+                                onChange={handleCompareDirectionChange}
+                                size='sm'
+                                style={{ width: '150px' }}
+                                aria-label={t('compareDividerHint')}
+                            >
+                                <Option value='horizontal'>{t('compareDividerLeftRight')}</Option>
+                                <Option value='vertical'>{t('compareDividerTopBottom')}</Option>
+                            </Select>
+                        </SettingRow>
+                    )}
                 </div>
             </SettingSection>
 

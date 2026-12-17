@@ -514,3 +514,61 @@ test('With the arcgis-map component (ExB 1.21+), the swipe is its child via refe
   assert.equal(swipe.removed, true)
   assert.equal(swipe.leadingLayers, undefined, 'Deprecated leadingLayers is not touched on SDK 5.x')
 })
+
+test('The divider can split top and bottom: set in settings, switchable while comparing, labels follow', async () => {
+  const s = await compareGallery({ compareDirection: 'vertical' })
+  let tree = s.render()
+  option(tree, 'Streets').props.onClick()
+  tree = s.render()
+  headerParts(tree).compare.props.onClick()
+  tree = s.render()
+  assert.ok(text(nodes(tree, n => n.props.className === 'compare-bar')[0]).includes('Choose a basemap to show on the top of the map.'))
+
+  option(tree, 'Imagery').props.onClick()
+  tree = await s.settle()
+  const first = s.swipes[0]
+  assert.equal(first.direction, 'vertical', 'arcgis-swipe direction vertical puts the compare basemap on top')
+  assert.ok(text(nodes(tree, n => n.props.className === 'compare-indicator')[0]).includes('Top'))
+  assert.ok(text(nodes(tree, n => n.props.className === 'compare-indicator right')[0]).includes('Bottom'))
+  assert.match(option(tree, 'Imagery').props['aria-label'], /top for comparison/)
+  assert.match(option(tree, 'Streets').props['aria-label'], /bottom for comparison/)
+
+  const group = nodes(tree, n => n.props.className === 'compare-direction')[0]
+  const [sideBySide, topBottom] = nodes(group, n => n.type === 'Button')
+  assert.equal(topBottom.props['aria-pressed'], true)
+  assert.equal(sideBySide.props['aria-pressed'], false)
+
+  // Move the divider, then switch to left and right: the swipe is rebuilt, the position kept
+  nodes(tree, n => n.type === 'CalciteSlider')[0].props.onCalciteSliderInput({ target: { value: '30' } })
+  tree = s.render()
+  sideBySide.props.onClick()
+  tree = await s.settle()
+  assert.equal(first.removed, true, 'The old swipe is taken off the map')
+  assert.equal(s.swipes.length, 2)
+  assert.equal(s.swipes[1].direction, 'horizontal')
+  assert.equal(s.swipes[1].position, 30)
+  assert.equal(s.swipes[1].startLayers.items.length, 2, 'Same compare layers, not reloaded')
+  assert.ok(text(nodes(tree, n => n.props.className === 'compare-indicator')[0]).includes('Left'))
+  assert.equal(nodes(nodes(tree, n => n.props.className === 'compare-direction')[0], n => n.type === 'Button')[0].props['aria-pressed'], true)
+
+  // Blend mode has no divider, so no direction buttons
+  buttonOf(tree, 'Blend').props.onClick()
+  tree = s.render()
+  assert.equal(nodes(tree, n => n.props.className === 'compare-direction').length, 0)
+})
+
+test('Left and right stays the default divider', async () => {
+  const s = await compareGallery()
+  let tree = s.render()
+  option(tree, 'Streets').props.onClick()
+  tree = s.render()
+  headerParts(tree).compare.props.onClick()
+  tree = s.render()
+  option(tree, 'Imagery').props.onClick()
+  await s.settle()
+  assert.equal(s.swipes[0].direction, 'horizontal')
+})
+
+function buttonOf (tree, label) {
+  return nodes(tree, n => n.type === 'Button' && text(n).trim() === label)[0]
+}

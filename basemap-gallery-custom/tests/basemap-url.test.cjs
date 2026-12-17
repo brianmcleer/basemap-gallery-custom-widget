@@ -719,3 +719,30 @@ test('A widget opened after the startup extension applied the default leaves the
   assert.equal(s.map.basemap.portalItem.id, 'a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4', 'Opening the gallery does not re-apply a default the extension already applied')
   assert.match(option(tree, 'Streets').props['aria-label'], /currently selected/)
 })
+
+test('Compare divider: settings select, XML export and import of top and bottom', async () => {
+  const s = settingsHarness({ config: { basemaps: [], compareDirection: 'vertical' } })
+  let tree = await s.settle()
+  buttonWithText(tree, 'Generate XML').props.onClick()
+  tree = s.render()
+  const xml = nodes(tree, n => n.type === 'TextArea' && n.props.readOnly)[0]?.props.value || nodes(tree, n => n.type === 'TextArea')[0].props.value
+  assert.match(xml, /<compareDirection>vertical<\/compareDirection>/)
+
+  const select = nodes(tree, n => n.type === 'Select' && n.props.onChange && (n.props.value === 'vertical' || n.props.value === 'horizontal'))[0]
+  assert.equal(select.props.value, 'vertical')
+  select.props.onChange({ target: { value: 'horizontal' } })
+  assert.equal(s.changes.at(-1).config.compareDirection, 'horizontal')
+
+  const target = settingsHarness({ config: { basemaps: [] } })
+  tree = await target.settle()
+  const importArea = nodes(tree, n => n.type === 'TextArea' && n.props.value === '')[0]
+  importArea.props.onChange({ target: { value: xml } })
+  tree = target.render()
+  buttonWithText(tree, 'Import Configuration').props.onClick()
+  await target.settle()
+  assert.equal(target.changes.at(-1).config.compareDirection, 'vertical')
+
+  const off = settingsHarness({ config: { basemaps: [], enableCompare: false } })
+  tree = await off.settle()
+  assert.equal(nodes(tree, n => n.type === 'Select' && (n.props.value === 'vertical' || n.props.value === 'horizontal')).length, 0, 'Hidden when compare is off')
+})
